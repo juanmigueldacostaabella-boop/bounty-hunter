@@ -1,7 +1,7 @@
 {
   "startedAt": "2026-10-22T17:42:39.917Z",
-  "lastScanAt": "2026-12-05T14:44:04.969Z",
-  "scanCount": 941,
+  "lastScanAt": "2026-12-05T22:01:25.602Z",
+  "scanCount": 942,
   "config": {
     "githubToken": "",
     "payoutAddress": "github.com/juanmigueldacostaabella-boop",
@@ -10,8 +10,8 @@
     "minBountyUsd": 20
   },
   "metrics": {
-    "totalBountiesDetected": 75,
-    "totalBountyPoolUsd": 87372,
+    "totalBountiesDetected": 74,
+    "totalBountyPoolUsd": 87072,
     "solutionsGenerated": 62,
     "potentialEarningsUsd": 154278,
     "prsSubmitted": 56
@@ -1792,6 +1792,21 @@
   ],
   "logs": [
     {
+      "time": "2026-12-05T22:01:28.037Z",
+      "level": "INFO",
+      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $87,072 USD."
+    },
+    {
+      "time": "2026-12-05T22:01:25.603Z",
+      "level": "INFO",
+      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
+    },
+    {
+      "time": "2026-12-05T22:01:25.602Z",
+      "level": "SYSTEM",
+      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
+    },
+    {
       "time": "2026-12-05T14:44:07.164Z",
       "level": "INFO",
       "msg": "Escaneo completado: 40 bounties activos con un pozo total de $87,372 USD."
@@ -2275,21 +2290,6 @@
       "time": "2026-11-22T23:43:49.101Z",
       "level": "INFO",
       "msg": "Escaneo completado: 40 bounties activos con un pozo total de $84,827 USD."
-    },
-    {
-      "time": "2026-11-22T23:43:47.350Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-11-22T23:43:47.349Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-11-22T18:28:25.087Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $84,507 USD."
     }
   ]
 }
