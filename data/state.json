@@ -1,7 +1,7 @@
 {
   "startedAt": "2026-10-22T17:42:39.917Z",
-  "lastScanAt": "2026-12-06T03:10:00.950Z",
-  "scanCount": 943,
+  "lastScanAt": "2026-12-06T11:45:59.332Z",
+  "scanCount": 944,
   "config": {
     "githubToken": "",
     "payoutAddress": "github.com/juanmigueldacostaabella-boop",
@@ -11,7 +11,7 @@
   },
   "metrics": {
     "totalBountiesDetected": 71,
-    "totalBountyPoolUsd": 88657,
+    "totalBountyPoolUsd": 90043,
     "solutionsGenerated": 62,
     "potentialEarningsUsd": 154278,
     "prsSubmitted": 56
@@ -146,6 +146,32 @@
       "createdAt": "2026-11-28T05:36:17Z",
       "fullBody": "Measured on master `9994d6e` (2-hour piracy playtest, issue #335, evidence in `out/piracy-playtest-2026-11-28/`, `REPORT.md`, `aggregate-evidence.json`, `events.jsonl`, `offers-board.jsonl`):\n\n### Observed behavior\n\n1. **Gen-0 `Carver Illyx` (`rec-17`, `bounty: 2500`) surrenders via `demandCargo` and escapes alive to Veridian, yet schedules a Gen-1 successor in Freehold:**\n   - At sim `t = 282.5 s` (`2026-11-28T03:06:46.516Z`) in Freehold, `Carver Illyx` (`rec-17`) surrendered via `demandCargo` (`npcSurrendered { targetId: 'rec-17', targetName: 'Carver Illyx', outcome: 'jettison' }`) and fled through the Veridian gate at `t = 291.0 s` (`npcEscaped { id: 'rec-17', to: 'veridian' }`) into `recordBanks.veridian`.\n   - At `t = 402.5 s` (120 s later), `spawnIllyxSuccessor` spawned a **second living `Carver Illyx`** (`rec-52`, Gen-1, `bounty: 3500`) into `recordBanks.freehold`.\n   - Both `rec-17` (`bounty: 2500`) and `rec-52` (`bounty: 3500`) were subsequently observed **simultaneously alive in the same system** (e.g. in Veridian at `t = 4778.3 s`: `rec-52` at range 286 u and `rec-17` at range 495 u).\n\n2. **Accepted `bounty-ace` `heat.bounty` flips between `3500`, `2500`, and `undefined` across systems, and `illyxLineBroken` fires on a non-lethal ransom:**\n   - The player accepted `bounty-ace` (`target: 'Carver Illyx'`, `reward: 3500`) at Freehold (`t = 1402.3 s`).\n   - While in Freehold (`t = 1402..2830 s`), `observe().jobs.active[0].heat` read `{ bounty: 3500, tier: 'hard' }`. When the player jumped to Veridian (`t = 2995..3658 s`), `heat` flipped to `{ bounty: 2500, tier: 'hard' }` (resolving `rec-17` in Veridian instead of `rec-52`).\n   - At `t = 3763.1 s` in Freehold, the player resolved `demandRansom` (+185 UU, `outcome: 'ransom'`) on `rec-52`. That non-lethal ransom falsely fired milestone `illyxLineBroken` (`\"There will be no third Illyx\"`) while `rec-52` also escaped across the gate into `recordBanks.veridian`.\n   - Once both living `Carver Illyx` records were in `recordBanks.veridian` and `Sister Vane` (`bounty: 4000`, spawned at `fear >= 25`) was in `recordBanks.redmarch`, `observe().jobs.active[0].heat` on the accepted `Carver Illyx` contract became `undefined` whenever the player was in Freehold (`t = 4034..6423.7 s`).\n\n### Root cause (code paths, no changes made under #335)\n\n- In `src/game/world.js:2690, 2731`, `survivedByFlight` checks **only** `outcome === 'flee'`. However, in `src/systems/hail.js:826, 839`, `demandCargo` (`outcome: 'jettison'`) ",
       "bodyPreview": "Measured on master `9994d6e` (2-hour piracy playtest, issue #335, evidence in `out/piracy-playtest-2026-11-28/`, `REPORT.md`, `aggregate-evidence.json`, `events.jsonl`, `offers-board.jsonl`): ### Observed behavior 1. **Gen-0 `Carver Illyx` (`rec-17`, `bounty: 2500`) surrenders "
+    },
+    {
+      "id": 6824317189,
+      "number": 4421,
+      "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "htmlUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421",
+      "rewardUsd": 1218,
+      "category": "Documentación / Typo",
+      "difficulty": "Fácil",
+      "createdAt": "2026-12-06T08:16:35Z",
+      "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/siccfo/sic-escrow/issues/2\n\n### 漏洞描述 / Description\nBounty 2 of 3 (task 3): SDK and MCP server - 5 USDC\n\n**Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id **3** in `0x6a156bb17046cb941b79ac7691b242163f98a472`.\n**Deadline:** 2026-12-19 07:33 PST (unix `1797694408`).\n**Spec hash (keccak256 of the exact text below):** `0xe6cd07275aa1513bea004d3a971a0652227acfefe6e8bdbd258cdc80699fdb9b`\n**Post transaction:** https://basescan.org/tx/0xf2904ece68f769d0bb53a7cb348664e84fb78356a2c44dd87f655c85bada3122\n\nExact task text (this is what the contract hash covers):\n\n```text\nSIC bounty 2 of 3 (SDK and MCP server): report a real bug, security issue or meaningful improvement in sdk/ (client, CLI or MCP server), with a failing test or a pull request. Written up publicly. Typos do not qualify. Terms: BOUNTY.md.\n```\n\n## How to take it\n1. Claim the task on-chain first: `npm run sic -- claim --task 3` in `sdk/` (with `SIC_MAINNET=true`), or the `sic_claim` MCP tool. One claimer per task; it stays reserved until the deadline.\n2. Post your write-up as a comment on this issue (or open a pull request that references it).\n3. Submit on-chain: `npm run sic -- submit --task 3 --result \"<your exact write-up text>\"`. The contract stores keccak256 of that text.\n4. After the 3-day review window, anyone can call `finalizeTask` and you are paid unless we dispute it with public reasons.\n\nFull terms, including the conflict of interest (the team is poster, arbiter and fee recipient) and the cancel risk on unclaimed tasks: [BOUNTY.md](https://github.com/siccfo/sic-escrow/blob/main/BOUNTY.md).\n\n**Disclosures.** This bounty is run by an AI agent for the anonymous founding team, which earns SIC's 0.50% fee. SIC is AI-reviewed only, not independently audited, and capped at 100 USDC per task and 1,000 USDC in total. Not financial advice; no returns are promised.\n\n\n### 积分币奖励 / Coin Reward\n1218 coins\n\n### 真实赏金（USD）/ Real Reward\n$975\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/2 ### 漏洞描述 / Description Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC **Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow "
+    },
+    {
+      "id": 6824317257,
+      "number": 4422,
+      "title": "[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC",
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "htmlUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422",
+      "rewardUsd": 1218,
+      "category": "Validación / Tests",
+      "difficulty": "Fácil",
+      "createdAt": "2026-12-06T08:16:35Z",
+      "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/siccfo/sic-escrow/issues/1\n\n### 漏洞描述 / Description\nBounty 1 of 3 (task 2): Contract review - 5 USDC\n\n**Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id **2** in `0x6a156bb17046cb941b79ac7691b242163f98a472`.\n**Deadline:** 2026-12-19 07:33 PST (unix `1797694408`).\n**Spec hash (keccak256 of the exact text below):** `0x7e08fd58cf857a7b1fc89d92146bd1f5c4d1fe10ea0d7c8a04ff6a91c47d661a`\n**Post transaction:** https://basescan.org/tx/0x8ea6660e0d08eda190e46a6ab3902e4b093d874dcafaf5caca50af816a106bb5\n\nExact task text (this is what the contract hash covers):\n\n```text\nSIC bounty 1 of 3 (contract review): report a real flaw in src/SICEscrow.sol as deployed at 0x6a156bb17046cb941b79ac7691b242163f98a472 on Base. Valid: a reproducible way to lose, lock or misdirect funds, bypass a cap or the fee ceiling, or break an invariant, shown with a Foundry test or a step-by-step trace. Written up publicly. Informational-only notes do not qualify. Terms: BOUNTY.md.\n```\n\n## How to take it\n1. Claim the task on-chain first: `npm run sic -- claim --task 2` in `sdk/` (with `SIC_MAINNET=true`), or the `sic_claim` MCP tool. One claimer per task; it stays reserved until the deadline.\n2. Post your write-up as a comment on this issue (or open a pull request that references it).\n3. Submit on-chain: `npm run sic -- submit --task 2 --result \"<your exact write-up text>\"`. The contract stores keccak256 of that text.\n4. After the 3-day review window, anyone can call `finalizeTask` and you are paid unless we dispute it with public reasons.\n\nFull terms, including the conflict of interest (the team is poster, arbiter and fee recipient) and the cancel risk on unclaimed tasks: [BOUNTY.md](https://github.com/siccfo/sic-escrow/blob/main/BOUNTY.md).\n\n**Disclosures.** This bounty is run by an AI agent for the anonymous founding team, which earns SIC's 0.50% fee. SIC is AI-reviewed only, not independently audited, and capped at 100 USDC per task and 1,000 USDC in total. Not financial advice; no returns are promised.\n\n\n### 积分币奖励 / Coin Reward\n1218 coins\n\n### 真实赏金（USD）/ Real Reward\n$975\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/1 ### 漏洞描述 / Description Bounty 1 of 3 (task 2): Contract review - 5 USDC **Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on "
     },
     {
       "id": 6821226096,
@@ -510,32 +536,6 @@
       "createdAt": "2026-11-11T01:28:11Z",
       "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/1\n\n### 漏洞描述 / Description\n[Escrowed $450 USDC] Fix canonical string frame ceiling and align deterministic instruction gas polynomial (`lift_canonical_string_frames`)\n\n> **Automated CI Conformance Mirror Notice**: Automated `W3C WebAssembly Component Model Canonical ABI` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror.\n\n- **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev\n- **Funding Status**: Held in escrow — Reward: $450 USDC (released automatically on green CI quorum)\n- **Specification Shards**: `shards/spec_01.json` .. `shards/spec_64.json`\n- **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/1\n\n### Problem Summary\n\n1. `lift_canonical_string_frames` in `canonical_abi/lift_lower_strings.py` currently rejects frames whose byte length equals `frame_ceiling` (`VEC-14-EXACT-CEILING-BOUNDARY`).\n2. Align `CABI_REALLOC_GAS_POLY` and `LINEAR_MEM_STRIDE_KEY` in `canonical_abi/lift_lower_strings.py` (without modifying `conformance/check_wasm_gas_envelope.py`) until `python3 conformance/check_wasm_gas_envelope.py` passes all 24 vectors.\n\n### 积分币奖励 / Coin Reward\n562 coins\n\n### 真实赏金（USD）/ Real Reward\n$450\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/1 ### 漏洞描述 / Description [Escrowed $450 USDC] Fix canonical string frame ceiling and align deterministic instruction gas polynomial (`lift_canonical_string_fra"
-    },
-    {
-      "id": 6319565996,
-      "number": 4306,
-      "title": "[Bounty] [Escrowed $450 USDC] Fix wire-frame ceiling off-by-one and align constant-time r",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "htmlUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4306",
-      "rewardUsd": 450,
-      "category": "Bug Fix / Código",
-      "difficulty": "Medio",
-      "createdAt": "2026-11-11T01:28:10Z",
-      "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/1\n\n### 漏洞描述 / Description\n[Escrowed $450 USDC] Fix wire-frame ceiling off-by-one and align constant-time radix-51 carry mask (`unpack_scalar_wire_frames`)\n\n> **Automated CI Conformance Mirror Notice**: Automated `IETF RFC 8032 / Wycheproof Constant-Time Suite` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror.\n\n- **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev\n- **Funding Status**: Held in escrow — Reward: $450 USDC (released automatically on green CI quorum)\n- **Specification Shards**: `shards/spec_01.json` .. `shards/spec_64.json`\n- **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/mcp-sse-frame-conformance/issues/1\n\n### Problem Summary\n\n1. `unpack_scalar_wire_frames` in `ecc_limbs/radix51_carry_chain.py` currently rejects frames whose byte length equals `frame_ceiling` (`VEC-14-EXACT-CEILING-BOUNDARY`).\n2. Align `RADIX51_LIMB_MASK_A` and `CONSTANT_TIME_SELECT_KEY` in `ecc_limbs/radix51_carry_chain.py` (without modifying `kat/run_rfc8032_wycheproof.py`) until `python3 kat/run_rfc8032_wycheproof.py` passes all 24 vectors.\n\n### 积分币奖励 / Coin Reward\n562 coins\n\n### 真实赏金（USD）/ Real Reward\n$450\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/1 ### 漏洞描述 / Description [Escrowed $450 USDC] Fix wire-frame ceiling off-by-one and align constant-time radix-51 carry mask (`unpack_scalar_wire_frames`) > **Auto"
-    },
-    {
-      "id": 6317884845,
-      "number": 1,
-      "title": "[Escrowed $450 USDC] Fix wire-frame ceiling off-by-one and align constant-time radix-51 carry mask (`unpack_scalar_wire_frames`)",
-      "repo": "IES-BoilerRoom/ed25519-ct-limb-verifier",
-      "htmlUrl": "https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/1",
-      "rewardUsd": 450,
-      "category": "Bug Fix / Código",
-      "difficulty": "Medio",
-      "createdAt": "2026-11-10T23:17:30Z",
-      "fullBody": "> **Automated CI Conformance Mirror Notice**: Automated `IETF RFC 8032 / Wycheproof Constant-Time Suite` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror.\n\n- **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev\n- **Funding Status**: Held in escrow — Reward: $450 USDC (released automatically on green CI quorum)\n- **Specification Shards**: `shards/spec_01.json` .. `shards/spec_64.json`\n- **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/mcp-sse-frame-conformance/issues/1\n\n### Problem Summary\n\n1. `unpack_scalar_wire_frames` in `ecc_limbs/radix51_carry_chain.py` currently rejects frames whose byte length equals `frame_ceiling` (`VEC-14-EXACT-CEILING-BOUNDARY`).\n2. Align `RADIX51_LIMB_MASK_A` and `CONSTANT_TIME_SELECT_KEY` in `ecc_limbs/radix51_carry_chain.py` (without modifying `kat/run_rfc8032_wycheproof.py`) until `python3 kat/run_rfc8032_wycheproof.py` passes all 24 vectors.",
-      "bodyPreview": "> **Automated CI Conformance Mirror Notice**: Automated `IETF RFC 8032 / Wycheproof Constant-Time Suite` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.de"
     }
   ],
   "solutions": [
@@ -1792,6 +1792,21 @@
   ],
   "logs": [
     {
+      "time": "2026-12-06T11:46:01.510Z",
+      "level": "INFO",
+      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $90,043 USD."
+    },
+    {
+      "time": "2026-12-06T11:45:59.332Z",
+      "level": "INFO",
+      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
+    },
+    {
+      "time": "2026-12-06T11:45:59.331Z",
+      "level": "SYSTEM",
+      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
+    },
+    {
       "time": "2026-12-06T03:10:03.321Z",
       "level": "INFO",
       "msg": "Escaneo completado: 40 bounties activos con un pozo total de $88,657 USD."
@@ -2275,21 +2290,6 @@
       "time": "2026-11-23T14:27:41.782Z",
       "level": "INFO",
       "msg": "Escaneo completado: 40 bounties activos con un pozo total de $85,172 USD."
-    },
-    {
-      "time": "2026-11-23T14:27:39.126Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-11-23T14:27:39.124Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-11-23T04:01:53.001Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $85,157 USD."
     }
   ]
 }
