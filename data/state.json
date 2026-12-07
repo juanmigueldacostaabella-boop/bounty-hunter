@@ -1,7 +1,7 @@
 {
   "startedAt": "2026-10-22T17:42:39.917Z",
-  "lastScanAt": "2026-12-06T19:30:29.267Z",
-  "scanCount": 945,
+  "lastScanAt": "2026-12-07T01:28:09.405Z",
+  "scanCount": 946,
   "config": {
     "githubToken": "",
     "payoutAddress": "github.com/juanmigueldacostaabella-boop",
@@ -10,8 +10,8 @@
     "minBountyUsd": 20
   },
   "metrics": {
-    "totalBountiesDetected": 75,
-    "totalBountyPoolUsd": 90143,
+    "totalBountiesDetected": 72,
+    "totalBountyPoolUsd": 91404,
     "solutionsGenerated": 62,
     "potentialEarningsUsd": 154278,
     "prsSubmitted": 56
@@ -146,6 +146,19 @@
       "createdAt": "2026-11-28T05:36:17Z",
       "fullBody": "Measured on master `9994d6e` (2-hour piracy playtest, issue #335, evidence in `out/piracy-playtest-2026-11-28/`, `REPORT.md`, `aggregate-evidence.json`, `events.jsonl`, `offers-board.jsonl`):\n\n### Observed behavior\n\n1. **Gen-0 `Carver Illyx` (`rec-17`, `bounty: 2500`) surrenders via `demandCargo` and escapes alive to Veridian, yet schedules a Gen-1 successor in Freehold:**\n   - At sim `t = 282.5 s` (`2026-11-28T03:06:46.516Z`) in Freehold, `Carver Illyx` (`rec-17`) surrendered via `demandCargo` (`npcSurrendered { targetId: 'rec-17', targetName: 'Carver Illyx', outcome: 'jettison' }`) and fled through the Veridian gate at `t = 291.0 s` (`npcEscaped { id: 'rec-17', to: 'veridian' }`) into `recordBanks.veridian`.\n   - At `t = 402.5 s` (120 s later), `spawnIllyxSuccessor` spawned a **second living `Carver Illyx`** (`rec-52`, Gen-1, `bounty: 3500`) into `recordBanks.freehold`.\n   - Both `rec-17` (`bounty: 2500`) and `rec-52` (`bounty: 3500`) were subsequently observed **simultaneously alive in the same system** (e.g. in Veridian at `t = 4778.3 s`: `rec-52` at range 286 u and `rec-17` at range 495 u).\n\n2. **Accepted `bounty-ace` `heat.bounty` flips between `3500`, `2500`, and `undefined` across systems, and `illyxLineBroken` fires on a non-lethal ransom:**\n   - The player accepted `bounty-ace` (`target: 'Carver Illyx'`, `reward: 3500`) at Freehold (`t = 1402.3 s`).\n   - While in Freehold (`t = 1402..2830 s`), `observe().jobs.active[0].heat` read `{ bounty: 3500, tier: 'hard' }`. When the player jumped to Veridian (`t = 2995..3658 s`), `heat` flipped to `{ bounty: 2500, tier: 'hard' }` (resolving `rec-17` in Veridian instead of `rec-52`).\n   - At `t = 3763.1 s` in Freehold, the player resolved `demandRansom` (+185 UU, `outcome: 'ransom'`) on `rec-52`. That non-lethal ransom falsely fired milestone `illyxLineBroken` (`\"There will be no third Illyx\"`) while `rec-52` also escaped across the gate into `recordBanks.veridian`.\n   - Once both living `Carver Illyx` records were in `recordBanks.veridian` and `Sister Vane` (`bounty: 4000`, spawned at `fear >= 25`) was in `recordBanks.redmarch`, `observe().jobs.active[0].heat` on the accepted `Carver Illyx` contract became `undefined` whenever the player was in Freehold (`t = 4034..6423.7 s`).\n\n### Root cause (code paths, no changes made under #335)\n\n- In `src/game/world.js:2690, 2731`, `survivedByFlight` checks **only** `outcome === 'flee'`. However, in `src/systems/hail.js:826, 839`, `demandCargo` (`outcome: 'jettison'`) ",
       "bodyPreview": "Measured on master `9994d6e` (2-hour piracy playtest, issue #335, evidence in `out/piracy-playtest-2026-11-28/`, `REPORT.md`, `aggregate-evidence.json`, `events.jsonl`, `offers-board.jsonl`): ### Observed behavior 1. **Gen-0 `Carver Illyx` (`rec-17`, `bounty: 2500`) surrenders "
+    },
+    {
+      "id": 6835361360,
+      "number": 23,
+      "title": "Argo bounty: 7–13 Dec 2026, proposed",
+      "repo": "LoneWonderer1976/argo",
+      "htmlUrl": "https://github.com/LoneWonderer1976/argo/issues/23",
+      "rewardUsd": 2026,
+      "category": "Bug Fix / Código",
+      "difficulty": "Medio",
+      "createdAt": "2026-12-07T00:37:26Z",
+      "fullBody": "<!-- argo-bounty: 2026-12-07 -->\n**The bounty proposed for 7–13 Dec 2026.** Thomas cannot see it until you approve it.\n\n🎯 **Get out on 4 different days this week**\nReward: **£1.00 extra**\n\nHis last 12 weeks would have hit it in **0**.\nDrawn from the menu: target `active_days` (bar from 2 to 4), reward `cash_bonus`.\n\n**Reply with a line, or several** (one per line, or separated by ;):\n- **approve**: it goes on his page\n- **veto**: no bounty that week\n- **reroll**: draw another from the menu\n- **bar 8**: a different bar (once he can see it, only lower)\n- **reward £3 · reward x2 · reward week x1.5 · reward treat <what it is>**: a different reward; add cap £4 after a multiplier (once he can see it, only more of the same)\n- **target <key> · target <key> 10**: another line of the menu, and its bar if you name one\n- **propose**: draw one for a week that has none\n\nNothing reaches his page until you reply **approve**; if you never do, it lapses with the week. Once he can see it, it can only get easier or bigger. The menu is `data/bounty_targets.csv` and `data/bounty_rewards.csv` in the repository.\n",
+      "bodyPreview": "<!-- argo-bounty: 2026-12-07 --> **The bounty proposed for 7–13 Dec 2026.** Thomas cannot see it until you approve it. 🎯 **Get out on 4 different days this week** Reward: **£1.00 extra** His last 12 weeks would have hit it in **0**. Drawn from the menu: target `active_days` (b"
     },
     {
       "id": 6824317189,
@@ -523,19 +536,6 @@
       "createdAt": "2026-11-25T23:23:21Z",
       "fullBody": "<!-- workbench-outcome-format v1 -->\n## User outcome\nAs a user with funds in escrow, I want **outside researchers and an independent auditor to have looked at the program**, so that trust does not rest on internal review alone.\n\n## Outcome context\nAll five review rounds were internal (two Claude reviewers per surface; Codex blocked). SECURITY.md says the beta is unaudited. A$500 bounty planned after the guarded beta opens.\n\nFreeze review of 25 Nov 2026 against main at 22081e6 (live app checked in a browser the same day).\n\n## Scope and boundary\nBounty scope, rules and payout process in SECURITY.md; shortlist auditors and quote; schedule before raising per-job caps.\n\n**Non-goals:** Changing caps.\n\n## Dependencies\nMainnet launch.\n\n## BDD acceptance\n### RAP-1161-S1\n**Given** the bounty page  \n**When** a researcher reads it  \n**Then** scope, rules, reward and contact are clear\n\n## Evidence / definition of done\n- [ ] Pin the source commit, environment and commands; report actual outputs and known limitations.\n- [ ] Verify the success path and the relevant negative or failure paths.\n- [ ] Keep policy, data boundaries and required approvals intact; a denied, failed or timed-out control is a stop.\n- [ ] Review the final commit under this repository's review rules before it is reported done.\n\n## Human gate\nOwner funds the bounty and chooses the auditor.\n\n## Status\nOpen. This issue existing is not evidence that the outcome is implemented.\n\nReadiness: Needs owner (bounty funds, auditor choice).\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
       "bodyPreview": "<!-- workbench-outcome-format v1 --> ## User outcome As a user with funds in escrow, I want **outside researchers and an independent auditor to have looked at the program**, so that trust does not rest on internal review alone. ## Outcome context All five review rounds were inte"
-    },
-    {
-      "id": 6319566173,
-      "number": 4308,
-      "title": "[Bounty] [Escrowed $450 USDC] Fix canonical string frame ceiling and align deterministic ",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "htmlUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4308",
-      "rewardUsd": 450,
-      "category": "Validación / Tests",
-      "difficulty": "Fácil",
-      "createdAt": "2026-11-11T01:28:11Z",
-      "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/1\n\n### 漏洞描述 / Description\n[Escrowed $450 USDC] Fix canonical string frame ceiling and align deterministic instruction gas polynomial (`lift_canonical_string_frames`)\n\n> **Automated CI Conformance Mirror Notice**: Automated `W3C WebAssembly Component Model Canonical ABI` regression runner issue; manual pull requests from human engineers are not reviewed on this mirror.\n\n- **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev\n- **Funding Status**: Held in escrow — Reward: $450 USDC (released automatically on green CI quorum)\n- **Specification Shards**: `shards/spec_01.json` .. `shards/spec_64.json`\n- **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/1\n\n### Problem Summary\n\n1. `lift_canonical_string_frames` in `canonical_abi/lift_lower_strings.py` currently rejects frames whose byte length equals `frame_ceiling` (`VEC-14-EXACT-CEILING-BOUNDARY`).\n2. Align `CABI_REALLOC_GAS_POLY` and `LINEAR_MEM_STRIDE_KEY` in `canonical_abi/lift_lower_strings.py` (without modifying `conformance/check_wasm_gas_envelope.py`) until `python3 conformance/check_wasm_gas_envelope.py` passes all 24 vectors.\n\n### 积分币奖励 / Coin Reward\n562 coins\n\n### 真实赏金（USD）/ Real Reward\n$450\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/1 ### 漏洞描述 / Description [Escrowed $450 USDC] Fix canonical string frame ceiling and align deterministic instruction gas polynomial (`lift_canonical_string_fra"
     }
   ],
   "solutions": [
@@ -1792,6 +1792,21 @@
   ],
   "logs": [
     {
+      "time": "2026-12-07T01:28:11.425Z",
+      "level": "INFO",
+      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $91,404 USD."
+    },
+    {
+      "time": "2026-12-07T01:28:09.405Z",
+      "level": "INFO",
+      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
+    },
+    {
+      "time": "2026-12-07T01:28:09.403Z",
+      "level": "SYSTEM",
+      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
+    },
+    {
       "time": "2026-12-06T19:30:31.490Z",
       "level": "INFO",
       "msg": "Escaneo completado: 40 bounties activos con un pozo total de $90,143 USD."
@@ -2275,21 +2290,6 @@
       "time": "2026-11-24T11:39:51.307Z",
       "level": "INFO",
       "msg": "Escaneo completado: 40 bounties activos con un pozo total de $85,307 USD."
-    },
-    {
-      "time": "2026-11-24T11:39:48.626Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-11-24T11:39:48.624Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-11-24T01:47:40.158Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $84,932 USD."
     }
   ]
 }
