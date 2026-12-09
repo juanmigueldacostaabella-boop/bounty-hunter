@@ -1,7 +1,7 @@
 {
   "startedAt": "2026-10-22T17:42:39.917Z",
-  "lastScanAt": "2026-12-08T21:18:56.016Z",
-  "scanCount": 950,
+  "lastScanAt": "2026-12-09T05:55:32.911Z",
+  "scanCount": 951,
   "config": {
     "githubToken": "",
     "payoutAddress": "github.com/juanmigueldacostaabella-boop",
@@ -10,8 +10,8 @@
     "minBountyUsd": 20
   },
   "metrics": {
-    "totalBountiesDetected": 72,
-    "totalBountyPoolUsd": 90819,
+    "totalBountiesDetected": 74,
+    "totalBountyPoolUsd": 91562,
     "solutionsGenerated": 62,
     "potentialEarningsUsd": 154278,
     "prsSubmitted": 56
@@ -237,6 +237,19 @@
       "createdAt": "2026-11-13T09:59:07Z",
       "fullBody": "## 📝 Background\n\nIn `ttnn/cpp/ttnn/operations/eltwise/binary_backward/binary_backward.cpp`, multiple autograd backward operations accept an explicit `const std::optional<MemoryConfig>& output_mem_config` parameter, but drop it when allocating intermediate tensors or dispatching inner operation primitives.\n\nWhen callers supply an explicit memory configuration (such as `DRAM_MEMORY_CONFIG`, `L1_MEMORY_CONFIG`, or a specific sharded layout), these operations instantiate intermediate buffers under default/unpinned memory configurations. This causes silent placement divergence, unnecessary L1/DRAM transfers, and layout assertion failures in sharded backward graphs.\n\nThis is the binary backward counterpart to the recent memory config fixes in `unary_backward.cpp` (#64898, #64901).\n\n---\n\n## 💡 Affected Functions & Defect Analysis\n\n### 1. `squared_difference_bw` (lines 636–646)\nIn `squared_difference_bw`, the forward difference tensor is computed without forwarding `output_mem_config`:\n```cpp\n// Current (line 639):\nTensor difference = ttnn::subtract(input_a, other); // Drops output_mem_config\n```\nBecause `ttnn::subtract` defaults to interleaved placement, `difference` ignores the caller's explicit memory config, which is then multiplied with `grad_tensor` under `output_mem_config`.\n\n**Remediation:**\n```cpp\nTensor difference = ttnn::subtract(input_a, other, std::nullopt, output_mem_config);\n```\n\n---\n\n### 2. `bias_gelu_bw` (both overloads, lines 838–860)\nIn both the tensor-bias and scalar-bias overloads of `bias_gelu_bw`, the input sum is allocated without `output_mem_config`:\n```cpp\n// Overload 1 (line 840):\nTensor input = ttnn::add(input_a, input_b); // Drops output_mem_config\n\n// Overload 2 (line 855):\nTensor input = ttnn::add(input_tensor, bias); // Drops output_mem_config\n```\nThe subsequent `gelu_bw` call accepts `output_mem_config`, but receives an `input` tensor placed in default memory.\n\n**Remediation:**\n```cpp\n// Overload 1:\nTensor input = ttnn::add(input_a, input_b, std::nullopt, output_mem_config);\n\n// Overload 2:\nTensor input = ttnn::add(input_tensor, bias, std::nullopt, output_mem_config);\n```\n\n---\n\n### 3. `floor_mod_bw` and `fmod_bw` (lines 600–630)\nIn both `floor_mod_bw` and `fmod_bw`, the negation of `grad_tensor` drops `output_mem_config`:\n```cpp\n// floor_mod_bw (line 605):\nTensor grad_b = ttnn::multiply(ttnn::neg(grad_tensor), result_div, std::nullopt, output_mem_config);\n\n// fmod_bw (line 628):\nTensor grad_b = ttnn::multiply(ttnn::neg(grad_tensor",
       "bodyPreview": "## 📝 Background In `ttnn/cpp/ttnn/operations/eltwise/binary_backward/binary_backward.cpp`, multiple autograd backward operations accept an explicit `const std::optional<MemoryConfig>& output_mem_config` parameter, but drop it when allocating intermediate tensors or dispatching "
+    },
+    {
+      "id": 6887344909,
+      "number": 2,
+      "title": "Round 7 (cross-amm, build `8dc1bbe`) — independent re-pin, live conservation check, and capture assessment",
+      "repo": "Solizardking/percolator-bounties",
+      "htmlUrl": "https://github.com/Solizardking/percolator-bounties/issues/2",
+      "rewardUsd": 693,
+      "category": "Documentación / Typo",
+      "difficulty": "Fácil",
+      "createdAt": "2026-12-09T04:19:48Z",
+      "fullBody": "@toly — full report of our Round 7 work: an independent re-pin of the deployed set against `lean-mainnet-v4.json` (cli HEAD `7b54d16`), a live conservation check, and a capture assessment of the new cross-margin surface. Prepared from a fresh environment (no prior hunt state, no hunt wallet). **Bottom line up front: no capturable bug found. Conservation holds exactly on live mainnet. Two accounting paths remain open and are flagged below for rehearsal; one real mechanism is disclosure-grade only.**\n\n## 1. What Round 7 is\n\nRound 6's money was migrated 2026-12-09 into Round 7: **$6,934.20 in ten $693.42 targets**, same five programs, two NEW markets (BTC id 7, ETH id 8) at IM 500 / MM 250 bps (max 20x), and a single **19.55x cross-margined portfolio** (long BTC + short ETH) against a new ownerless OracleAmm whose LP holds the other side. First round to put a real, liquidatable, cross-margined position + LP inventory + fronting insurance under live keepers.\n\n## 2. Program set — live-verified byte-for-byte\n\nVerify method: `ProgramData[45 : 45+len]`, sha256, remainder zero. Upgrade authority on all five = funder `A3Mu2nQdjJXhJkuUDBbF2BdvgDs5KodNE9XsetXNMrCK` (unburned, unmoved). Read @ slot **479231547**.\n\n| program | id | len | sha256 | live |\n|---|---|---|---|---|\n| percolator (core) | `HYFrkpedXyt3sbUVx1BRaN8NifWyRtJR2u7DBJFxphFn` | 97416 | `b5c6ff8bd87d29e3cb9e96205111a5640760aa0d5afeb3c98cb89f48dc7ad14f` | ✅ match |\n| oracle_adapter | `DDBZLhYyyxXsPGnTZXk8ncvY5ePk2zRXb9NpzdWSYMuU` | 20368 | `2f060ed911f41335a72591ab2e8aaad83202739fa59a0310ebe4b27b2221a9ef` | ✅ match |\n| reward_module | `FZvzefaXuLqXgZnWABdshXudXosZi1W8T4U1AEnmDRXV` | 23560 | `7f067ab8dfc04e8c7bd3ccbcdf996bd19b493b300cbb8f1298986a60755a279c` | ✅ match |\n| insurance_module | `8sBbYVTLMaxKKo4BRiWQGkeyVoVoZU5ynDkpFcre7qpB` | 16256 | `013d3dac31acab3f83adebb193c05a2058e91ec89b1feccf7f848de933e0ff2c` | ✅ match |\n| oracle_amm_matcher | `C1sXGX9ud6n21sxGkYqxxVSamHZ6PZpa3bbbKHj8cHNB` | 25656 | `1fb047e96e73f109af8399765e236987af47b9cdaa87098f3764fde1aa56f02f` | ✅ match |\n\nNote: `insurance_module` is the **8dc1bbe** build (`013d3d…`), not the r5 `f9114d…` in the README table — the only byte change vs 08abab6. No last-deploy slot has moved since the r6 migration.\n\n## 3. Targets — live-confirmed\n\n- Cross portfolio `BeHkvUQNpmdqvWvjwShQaybCxjFemr8agrUJMSWhrb2J` (long 69455 BTC + short 2307369 ETH, 19.55x at open) vs LP `ConjRXr13213PgQepssWAxWo22KGCvLroo2g93Cu3yiV` (mirror, 1.72x), OracleAmm ctx `BS2XR",
+      "bodyPreview": "@toly — full report of our Round 7 work: an independent re-pin of the deployed set against `lean-mainnet-v4.json` (cli HEAD `7b54d16`), a live conservation check, and a capture assessment of the new cross-margin surface. Prepared from a fresh environment (no prior hunt state, no "
     },
     {
       "id": 6532567088,
@@ -523,19 +536,6 @@
       "createdAt": "2026-11-21T21:36:07Z",
       "fullBody": "Steinke and Zakynthinou offer US$500 for an affirmative solution of Conjecture 6 for all binary VC classes. The quantifiers cover all sample sizes n at least the VC dimension d, all iid data distributions for the original-CMI bound O(d), and every individual labeled sample for the empirical excess bound O(sqrt(d/n)). The separately rewarded real-threshold result is recorded in #239.\n\nI am extending that construction by encoding each example as a random signed endpoint on an ordered set of hypotheses. For dimension one the disagreement sets are laminar. For a countable domain this gives a common interval order on a countable core, and a learner can recover a proper output by describing the two occupied boundaries around its threshold. I am checking the empirical-process estimate, ghost-sample information accounting, empty intervals, and the scope beyond dimension one. This is work toward the general prize. [Original statement and offer](https://proceedings.mlr.press/v125/steinke20b/steinke20b.pdf) · [VC-one structure](https://arxiv.org/abs/1507.05307) · [Recent results for evaluated CMI](https://arxiv.org/abs/2610.10600)\n",
       "bodyPreview": "Steinke and Zakynthinou offer US$500 for an affirmative solution of Conjecture 6 for all binary VC classes. The quantifiers cover all sample sizes n at least the VC dimension d, all iid data distributions for the original-CMI bound O(d), and every individual labeled sample for th"
-    },
-    {
-      "id": 6615823351,
-      "number": 1161,
-      "title": "[Task] After V1: open the A$500 bug bounty and book a third-party audit of the program",
-      "repo": "nissan/reddi-agent-protocol",
-      "htmlUrl": "https://github.com/nissan/reddi-agent-protocol/issues/1161",
-      "rewardUsd": 500,
-      "category": "Validación / Tests",
-      "difficulty": "Fácil",
-      "createdAt": "2026-11-25T23:23:21Z",
-      "fullBody": "<!-- workbench-outcome-format v1 -->\n## User outcome\nAs a user with funds in escrow, I want **outside researchers and an independent auditor to have looked at the program**, so that trust does not rest on internal review alone.\n\n## Outcome context\nAll five review rounds were internal (two Claude reviewers per surface; Codex blocked). SECURITY.md says the beta is unaudited. A$500 bounty planned after the guarded beta opens.\n\nFreeze review of 25 Nov 2026 against main at 22081e6 (live app checked in a browser the same day).\n\n## Scope and boundary\nBounty scope, rules and payout process in SECURITY.md; shortlist auditors and quote; schedule before raising per-job caps.\n\n**Non-goals:** Changing caps.\n\n## Dependencies\nMainnet launch.\n\n## BDD acceptance\n### RAP-1161-S1\n**Given** the bounty page  \n**When** a researcher reads it  \n**Then** scope, rules, reward and contact are clear\n\n## Evidence / definition of done\n- [ ] Pin the source commit, environment and commands; report actual outputs and known limitations.\n- [ ] Verify the success path and the relevant negative or failure paths.\n- [ ] Keep policy, data boundaries and required approvals intact; a denied, failed or timed-out control is a stop.\n- [ ] Review the final commit under this repository's review rules before it is reported done.\n\n## Human gate\nOwner funds the bounty and chooses the auditor.\n\n## Status\nOpen. This issue existing is not evidence that the outcome is implemented.\n\nReadiness: Needs owner (bounty funds, auditor choice).\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
-      "bodyPreview": "<!-- workbench-outcome-format v1 --> ## User outcome As a user with funds in escrow, I want **outside researchers and an independent auditor to have looked at the program**, so that trust does not rest on internal review alone. ## Outcome context All five review rounds were inte"
     }
   ],
   "solutions": [
@@ -1792,6 +1792,21 @@
   ],
   "logs": [
     {
+      "time": "2026-12-09T05:55:35.918Z",
+      "level": "INFO",
+      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $91,562 USD."
+    },
+    {
+      "time": "2026-12-09T05:55:32.911Z",
+      "level": "INFO",
+      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
+    },
+    {
+      "time": "2026-12-09T05:55:32.910Z",
+      "level": "SYSTEM",
+      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
+    },
+    {
       "time": "2026-12-08T21:18:59.143Z",
       "level": "INFO",
       "msg": "Escaneo completado: 40 bounties activos con un pozo total de $90,819 USD."
@@ -2275,21 +2290,6 @@
       "time": "2026-11-26T05:15:31.123Z",
       "level": "INFO",
       "msg": "Escaneo completado: 40 bounties activos con un pozo total de $84,992 USD."
-    },
-    {
-      "time": "2026-11-26T05:15:28.998Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-11-26T05:15:28.996Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-11-25T23:25:24.922Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $85,582 USD."
     }
   ]
 }
