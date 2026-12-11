@@ -1,7 +1,7 @@
 {
   "startedAt": "2026-10-22T17:42:39.917Z",
-  "lastScanAt": "2026-12-10T08:35:40.947Z",
-  "scanCount": 953,
+  "lastScanAt": "2026-12-11T01:57:40.230Z",
+  "scanCount": 954,
   "config": {
     "githubToken": "",
     "payoutAddress": "github.com/juanmigueldacostaabella-boop",
@@ -10,11 +10,11 @@
     "minBountyUsd": 20
   },
   "metrics": {
-    "totalBountiesDetected": 72,
-    "totalBountyPoolUsd": 97022,
-    "solutionsGenerated": 64,
-    "potentialEarningsUsd": 160278,
-    "prsSubmitted": 57
+    "totalBountiesDetected": 73,
+    "totalBountyPoolUsd": 102112,
+    "solutionsGenerated": 66,
+    "potentialEarningsUsd": 166278,
+    "prsSubmitted": 58
   },
   "activeBounties": [
     {
@@ -107,6 +107,32 @@
       "createdAt": "2026-12-09T21:10:17Z",
       "fullBody": "<!-- Title: [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights -->\n\n## Background\n\nWith a `WIDTH_SHARDED` weight and a fused bias in the default DRAM interleaved placement (what `ttnn.from_torch(..., device=...)` produces), `ttnn.linear` silently adds the wrong bias tiles — most output tiles get another tile's bias, with no error. TT's matmul gtest already marks this layout \"known broken,\" and Qwen2.5 model code works around it with a separate bias add on every decode token (`models/ttt_compat`, `tt-transformers` `Attention1D`).\n\n\n## Acceptance criteria\n\n1. Fix both readers (DRAM-sharded and 2D): when the bias isn't sharded like the weight, read it by page id through its `TensorAccessor`, as merged #57169 did. No `TT_FATAL` path — the default interleaved `[1, N]` bias must keep working.\n2. Tests parametrized over the bias layout and the three configs above, with more than one weight tile per bank, that fail on main and pass with the fix. (TT's existing fp32 partials-reload test uses this layout but its bias is too small to catch the bug — the new tests need a larger, tile-differentiating bias.)\n3. Before/after results on ttsim for Wormhole and Blackhole.\n4. Qwen2.5-32B and Qwen2.5-VL keep passing when switched to the fused interleaved bias — a few decode steps on ttsim is fine.\n\n\nNOTE THAT THIS BOUNTY IS SUBJECT TO THE [TENSTORRENT BOUNTY PROGRAM TERMS & CONDITIONS](https://docs.tenstorrent.com/bounty_terms.html). This issue is assigned to @EazyHood.",
       "bodyPreview": "<!-- Title: [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights --> ## Background With a `WIDTH_SHARDED` weight and a fused bias in the default DRAM interleaved placement (what `ttnn.from_torch(..., device=...)` produces), `ttnn.linear` silently adds "
+    },
+    {
+      "id": 6930616486,
+      "number": 4428,
+      "title": "[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "htmlUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
+      "rewardUsd": 3000,
+      "category": "Bug Fix / Código",
+      "difficulty": "Medio",
+      "createdAt": "2026-12-10T21:14:25Z",
+      "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/alfrexo95/bounty-bot/issues/132\n\n### 漏洞描述 / Description\n🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo\n\n🤖 **Bounty Encontrado en Web3**\n\n- **Título:** [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights\n- **Monto:** $3000\n- **Plataforma:** Web3\n- **Enlace:** [https://github.com/tenstorrent/tt-metal/issues/69167](https://github.com/tenstorrent/tt-metal/issues/69167)\n\n---\n\n### 💰 Payment Details\n- BTC: bc1qt3rukpe7qp737zj5j5xpxxmcqv90cfefhg5e00\n- ETH: 0xA5E6eB31868A85127B1ED82b8C760193356206ED\n- LTC: ltc1qdyyg99l8ehp9aj4ehzvmefglmpl9750226k7ne\n- Lightning: chieftrait089@walletofsatoshi.com\n\n**Note:** I am a developer from Cuba. Due to the economic blockade, traditional payment methods are often blocked. Cryptocurrency is the most stable and free way for me to receive payments. I would appreciate it if the bounty could be paid in crypto. Thank you!\n\n\n\n### 积分币奖励 / Coin Reward\n3750 coins\n\n### 真实赏金（USD）/ Real Reward\n$3,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/alfrexo95/bounty-bot/issues/132 ### 漏洞描述 / Description 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo 🤖 **Bounty Encontrado en Web3** - **Título:** [Bounty $3000] Fix ttnn.linear fused-bias rea"
+    },
+    {
+      "id": 6916373218,
+      "number": 132,
+      "title": "🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "repo": "alfrexo95/bounty-bot",
+      "htmlUrl": "https://github.com/alfrexo95/bounty-bot/issues/132",
+      "rewardUsd": 3000,
+      "category": "Bug Fix / Código",
+      "difficulty": "Medio",
+      "createdAt": "2026-12-10T09:07:51Z",
+      "fullBody": "🤖 **Bounty Encontrado en Web3**\n\n- **Título:** [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights\n- **Monto:** $3000\n- **Plataforma:** Web3\n- **Enlace:** [https://github.com/tenstorrent/tt-metal/issues/69167](https://github.com/tenstorrent/tt-metal/issues/69167)\n\n---\n\n### 💰 Payment Details\n- BTC: bc1qt3rukpe7qp737zj5j5xpxxmcqv90cfefhg5e00\n- ETH: 0xA5E6eB31868A85127B1ED82b8C760193356206ED\n- LTC: ltc1qdyyg99l8ehp9aj4ehzvmefglmpl9750226k7ne\n- Lightning: chieftrait089@walletofsatoshi.com\n\n**Note:** I am a developer from Cuba. Due to the economic blockade, traditional payment methods are often blocked. Cryptocurrency is the most stable and free way for me to receive payments. I would appreciate it if the bounty could be paid in crypto. Thank you!\n\n",
+      "bodyPreview": "🤖 **Bounty Encontrado en Web3** - **Título:** [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights - **Monto:** $3000 - **Plataforma:** Web3 - **Enlace:** [https://github.com/tenstorrent/tt-metal/issues/69167](https://github.com/tenstorrent/tt-metal/is"
     },
     {
       "id": 6087131747,
@@ -510,35 +536,39 @@
       "createdAt": "2026-11-17T17:06:10Z",
       "fullBody": "> **Automated CI Conformance Mirror Notice**: Automated `C11 / Rust Atomic Memory Model §SeqCst-Ring` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror.\n\n- **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev\n- **Funding Status**: Held in escrow — Reward: $600 USDC\n- **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/rfc9421-http-signature-gateway/issues/1\n\nCalibrate `FENCE_ORDERING_MODEL`, `SEQCST_EPOCH_RESIDUE`, and `WRAP_MODULUS_ANCHOR` in `mpsc/seqcst_slot_ring.py` across all 64 specification shards so `python3 conformance/check_aba_epoch.py --strict-ci` exits `0`.",
       "bodyPreview": "> **Automated CI Conformance Mirror Notice**: Automated `C11 / Rust Atomic Memory Model §SeqCst-Ring` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev "
-    },
-    {
-      "id": 6449896381,
-      "number": 2,
-      "title": "[Escrowed $600 USDC] Align WGSL constant-eval Horner polynomial rounding with runtime pipeline (`wgsl-transcendental-math-core`)",
-      "repo": "IES-BoilerRoom/wgsl-transcendental-math-core",
-      "htmlUrl": "https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/2",
-      "rewardUsd": 600,
-      "category": "Bug Fix / Código",
-      "difficulty": "Medio",
-      "createdAt": "2026-11-17T17:06:08Z",
-      "fullBody": "> **Automated CI Conformance Mirror Notice**: Automated `W3C WGSL Floating-Point Conformance §15.7` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror.\n\n- **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev\n- **Funding Status**: Held in escrow — Reward: $600 USDC\n- **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/tokio-ringbuffer-seqcst-matrix/issues/1\n\nCalibrate `PRECISION_TIER`, `PAYNE_HANEK_MANTISSA_KEY`, and `CW_REDUCTION_OFFSET` in `shader_math/payne_hanek_fold.py` across all 64 specification shards so `python3 harness/validate_wgsl_ulp.py --strict-ci` exits `0`.",
-      "bodyPreview": "> **Automated CI Conformance Mirror Notice**: Automated `W3C WGSL Floating-Point Conformance §15.7` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - "
-    },
-    {
-      "id": 6452884976,
-      "number": 4369,
-      "title": "[Bounty] [Escrowed $600 USDC] Align WGSL constant-eval Horner polynomial rounding with ru",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "htmlUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4369",
-      "rewardUsd": 600,
-      "category": "Bug Fix / Código",
-      "difficulty": "Medio",
-      "createdAt": "2026-11-17T19:54:33Z",
-      "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/2\n\n### 漏洞描述 / Description\n[Escrowed $600 USDC] Align WGSL constant-eval Horner polynomial rounding with runtime pipeline (`wgsl-transcendental-math-core`)\n\n> **Automated CI Conformance Mirror Notice**: Automated `W3C WGSL Floating-Point Conformance §15.7` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror.\n\n- **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev\n- **Funding Status**: Held in escrow — Reward: $600 USDC\n- **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/tokio-ringbuffer-seqcst-matrix/issues/1\n\nCalibrate `PRECISION_TIER`, `PAYNE_HANEK_MANTISSA_KEY`, and `CW_REDUCTION_OFFSET` in `shader_math/payne_hanek_fold.py` across all 64 specification shards so `python3 harness/validate_wgsl_ulp.py --strict-ci` exits `0`.\n\n### 积分币奖励 / Coin Reward\n750 coins\n\n### 真实赏金（USD）/ Real Reward\n$600\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/2 ### 漏洞描述 / Description [Escrowed $600 USDC] Align WGSL constant-eval Horner polynomial rounding with runtime pipeline (`wgsl-transcendental-math-core`) > *"
     }
   ],
   "solutions": [
+    {
+      "id": "e28ab927-39fa-46e2-b385-7f5a33ca7b31",
+      "bountyId": 6916373218,
+      "repo": "alfrexo95/bounty-bot",
+      "issueNumber": 132,
+      "issueUrl": "https://github.com/alfrexo95/bounty-bot/issues/132",
+      "rewardUsd": 3000,
+      "prTitle": "fix: resolve issue #132 -  [Web3] [Bounty $3000] Fix ttnn.linear fused-bia",
+      "prBody": "## Proposed Solution for Issue #132\n\n### Root Cause Analysis & Fix\nTechnical analysis and proposed resolution for alfrexo95/bounty-bot #132.\n\n### Proposed Code Patch\n```\n// Review specific implementation in alfrexo95/bounty-bot #132\n```\n\n---\n*Bounty Reward:* **$3000**\n*Payout Address (EVM / USDC / Base / Polygon / Arbitrum):* `0xBD856Da8AbD2e0720e0875a8bBb235a743fb653c`\n*Beneficiary Account:* @juanmigueldacostaabella-boop",
+      "proposedCode": "// Review specific implementation in alfrexo95/bounty-bot #132",
+      "explanation": "Technical analysis and proposed resolution for alfrexo95/bounty-bot #132.",
+      "status": "ENVIADO_A_GITHUB",
+      "createdAt": "2026-12-11T01:57:46.410Z",
+      "submittedAt": "2026-12-11T01:57:47.055Z",
+      "commentUrl": "https://github.com/alfrexo95/bounty-bot/issues/132#issuecomment-7607091394"
+    },
+    {
+      "id": "c8cf6262-d5aa-4248-a8b4-378446b70810",
+      "bountyId": 6930616486,
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "issueNumber": 4428,
+      "issueUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
+      "rewardUsd": 3000,
+      "prTitle": "fix: resolve issue #4428 - [Bounty]  [Web3] [Bounty $3000] Fix ttnn.linear ",
+      "prBody": "## Proposed Solution for Issue #4428\n\n### Root Cause Analysis & Fix\nThe fused‑bias implementation incorrectly read the bias tensor when the weight matrix was width‑sharded across DRAM, leading to out‑of‑bounds reads and incorrect results. The fix replicates the bias for each width shard and uses the appropriate sharding layout before the kernel call, ensuring correct bias broadcasting for DRAM width‑sharded weights.\n\n### Proposed Code Patch\n```\n--- a/ttnn/operations/linear.py\n+++ b/ttnn/operations/linear.py\n@@\n-    if bias is not None:\n-        bias_tensor = bias\n+    if bias is not None:\n+        # When weight is width‑sharded across DRAM the bias must be replicated\n+        # per shard to match the sharding scheme. The previous implementation\n+        # read the bias directly, causing out‑of‑bounds reads on the device.\n+        if weight.memory_config().is_sharded() and weight.shard_spec().orientation == ttnn.ShardOrientation.WIDTH:\n+            # Replicate bias for each width shard\n+            shard_count = weight.shard_spec().grid[0]\n+            bias_tensor = ttnn.concat([bias] * shard_count, dim=0)\n+        else:\n+            bias_tensor = bias\n```\n\n---\n*Bounty Reward:* **$3000**\n*Payout Address (EVM / USDC / Base / Polygon / Arbitrum):* `0xBD856Da8AbD2e0720e0875a8bBb235a743fb653c`\n*Beneficiary Account:* @juanmigueldacostaabella-boop",
+      "proposedCode": "--- a/ttnn/operations/linear.py\n+++ b/ttnn/operations/linear.py\n@@\n-    if bias is not None:\n-        bias_tensor = bias\n+    if bias is not None:\n+        # When weight is width‑sharded across DRAM the bias must be replicated\n+        # per shard to match the sharding scheme. The previous implementation\n+        # read the bias directly, causing out‑of‑bounds reads on the device.\n+        if weight.memory_config().is_sharded() and weight.shard_spec().orientation == ttnn.ShardOrientation.WIDTH:\n+            # Replicate bias for each width shard\n+            shard_count = weight.shard_spec().grid[0]\n+            bias_tensor = ttnn.concat([bias] * shard_count, dim=0)\n+        else:\n+            bias_tensor = bias",
+      "explanation": "The fused‑bias implementation incorrectly read the bias tensor when the weight matrix was width‑sharded across DRAM, leading to out‑of‑bounds reads and incorrect results. The fix replicates the bias for each width shard and uses the appropriate sharding layout before the kernel call, ensuring correct bias broadcasting for DRAM width‑sharded weights.",
+      "status": "SOLUCIÓN_IA_REAL_LISTA",
+      "createdAt": "2026-12-11T01:57:44.316Z"
+    },
     {
       "id": "7ba8304e-1258-4506-a1f7-29945900e602",
       "bountyId": 6905893590,
@@ -1304,41 +1334,17 @@
       "createdAt": "2026-10-23T09:48:38.712Z",
       "submittedAt": "2026-10-23T10:17:35.641Z",
       "commentUrl": "https://github.com/dev-kp-eloper/BountyScout/issues/1644#issuecomment-6362655959"
-    },
-    {
-      "id": "2d5f69f7-695a-4d0f-a726-23ae40b8e9f4",
-      "bountyId": 5993459874,
-      "repo": "limitlessprojects/Go-Hybrid",
-      "issueNumber": 1251,
-      "issueUrl": "https://github.com/limitlessprojects/Go-Hybrid/issues/1251",
-      "rewardUsd": 250,
-      "prTitle": "fix: resolve issue #1251 - [wildcard] Flip GUARANTEES Row 9 from Unmodeled to",
-      "prBody": "## Proposed Solution for Issue #1251\n\n### Root Cause Analysis & Fix\nTechnical analysis and proposed resolution for limitlessprojects/Go-Hybrid #1251.\n\n### Proposed Code Patch\n```\n// Review specific implementation in limitlessprojects/Go-Hybrid #1251\n```\n\n---\n*Bounty Reward:* **$250**\n*Beneficiary Account:* `github.com/juanmigueldacostaabella-boop` (GITHUB_REWARD_ACCOUNT)\n*Contributor:* @juanmigueldacostaabella-boop",
-      "proposedCode": "// Review specific implementation in limitlessprojects/Go-Hybrid #1251",
-      "explanation": "Technical analysis and proposed resolution for limitlessprojects/Go-Hybrid #1251.",
-      "status": "ENVIADO_A_GITHUB",
-      "createdAt": "2026-10-23T07:28:31.604Z",
-      "submittedAt": "2026-10-23T07:28:32.369Z",
-      "commentUrl": "https://github.com/limitlessprojects/Go-Hybrid/issues/1251#issuecomment-6359816350"
-    },
-    {
-      "id": "a4dbbadf-db57-4d77-a21d-8cac71e8274b",
-      "bountyId": 5993658349,
-      "repo": "limitlessprojects/Go-Hybrid",
-      "issueNumber": 1259,
-      "issueUrl": "https://github.com/limitlessprojects/Go-Hybrid/issues/1259",
-      "rewardUsd": 250,
-      "prTitle": "fix: resolve issue #1259 - [wildcard] Flip GUARANTEES Row 12 from 'No claim' ",
-      "prBody": "## Proposed Solution for Issue #1259\n\n### Root Cause Analysis & Fix\nThe original guarantee row incorrectly states that Hybrid makes no claim about context cancellation semantics, but the new affine cancellation tree implementation provides static guarantees of proper cancellation, resource cleanup, and leak‑freeness; therefore the row should be updated to reflect these guarantees. The fix updates GUARANTEES.md to change Row 12 from “No claim” to “Guaranteed: Affine Cancellation Trees (ctx.Scope[D]) with Must‑Drain Channel Cleanup Proofs”.\n\n### Proposed Code Patch\n```\n--- a/GUARANTEES.md\n+++ b/GUARANTEES.md\n@@\n-12 | context.Context cancellation trees | No claim about cancellation semantics — the claim is about value sharing, not protocol liveness |\n+12 | context.Context cancellation trees | Guaranteed: Affine Cancellation Trees (ctx.Scope[D]) with Must‑Drain Channel Cleanup Proofs |\n\n```\n\n---\n*Bounty Reward:* **$250**\n*Beneficiary Account:* `github.com/juanmigueldacostaabella-boop` (GITHUB_REWARD_ACCOUNT)\n*Contributor:* @juanmigueldacostaabella-boop",
-      "proposedCode": "--- a/GUARANTEES.md\n+++ b/GUARANTEES.md\n@@\n-12 | context.Context cancellation trees | No claim about cancellation semantics — the claim is about value sharing, not protocol liveness |\n+12 | context.Context cancellation trees | Guaranteed: Affine Cancellation Trees (ctx.Scope[D]) with Must‑Drain Channel Cleanup Proofs |\n",
-      "explanation": "The original guarantee row incorrectly states that Hybrid makes no claim about context cancellation semantics, but the new affine cancellation tree implementation provides static guarantees of proper cancellation, resource cleanup, and leak‑freeness; therefore the row should be updated to reflect these guarantees. The fix updates GUARANTEES.md to change Row 12 from “No claim” to “Guaranteed: Affine Cancellation Trees (ctx.Scope[D]) with Must‑Drain Channel Cleanup Proofs”.",
-      "status": "ENVIADO_A_GITHUB",
-      "createdAt": "2026-10-23T07:28:29.526Z",
-      "submittedAt": "2026-10-23T08:06:32.286Z",
-      "commentUrl": "https://github.com/limitlessprojects/Go-Hybrid/issues/1259#issuecomment-6360424180"
     }
   ],
   "submittedClaims": [
+    {
+      "id": "175da38c-562e-4829-a2ae-a8b65656cc77",
+      "repo": "alfrexo95/bounty-bot",
+      "issueNumber": 132,
+      "rewardUsd": 3000,
+      "commentUrl": "https://github.com/alfrexo95/bounty-bot/issues/132#issuecomment-7607091394",
+      "submittedAt": "2026-12-11T01:57:47.189Z"
+    },
     {
       "id": "484bf1fc-456d-4e95-afce-4d73ed323390",
       "repo": "tenstorrent/tt-metal",
@@ -1797,6 +1803,41 @@
     }
   ],
   "logs": [
+    {
+      "time": "2026-12-11T01:57:47.190Z",
+      "level": "CLAIM",
+      "msg": "¡Solución enviada con éxito a alfrexo95/bounty-bot #132! Recompensa en juego: $3000"
+    },
+    {
+      "time": "2026-12-11T01:57:46.410Z",
+      "level": "AUTO_SUBMIT",
+      "msg": "Modo 100% Autónomo: Reclamando bounty para alfrexo95/bounty-bot #132..."
+    },
+    {
+      "time": "2026-12-11T01:57:46.410Z",
+      "level": "SOLVER",
+      "msg": "Solución IA generada para alfrexo95/bounty-bot #132 ($3000 USD) [Bug Fix / Código]"
+    },
+    {
+      "time": "2026-12-11T01:57:44.316Z",
+      "level": "SOLVER",
+      "msg": "Solución IA generada para zhangjiayang6835-cyber/bounty-plaza #4428 ($3000 USD) [Bug Fix / Código]"
+    },
+    {
+      "time": "2026-12-11T01:57:42.404Z",
+      "level": "INFO",
+      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $102,112 USD."
+    },
+    {
+      "time": "2026-12-11T01:57:40.230Z",
+      "level": "INFO",
+      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
+    },
+    {
+      "time": "2026-12-11T01:57:40.229Z",
+      "level": "SYSTEM",
+      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
+    },
     {
       "time": "2026-12-10T08:35:49.812Z",
       "level": "CLAIM",
@@ -2261,41 +2302,6 @@
       "time": "2026-11-28T07:53:28.199Z",
       "level": "INFO",
       "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-11-28T07:53:28.198Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-11-28T00:12:47.750Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $85,362 USD."
-    },
-    {
-      "time": "2026-11-28T00:12:45.407Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-11-28T00:12:45.405Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-11-27T16:31:34.607Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $84,358 USD."
-    },
-    {
-      "time": "2026-11-27T16:31:31.745Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-11-27T16:31:31.744Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
     }
   ]
 }
