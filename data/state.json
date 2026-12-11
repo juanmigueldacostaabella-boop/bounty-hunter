@@ -1,7 +1,7 @@
 {
   "startedAt": "2026-10-22T17:42:39.917Z",
-  "lastScanAt": "2026-12-11T01:57:40.230Z",
-  "scanCount": 954,
+  "lastScanAt": "2026-12-11T17:39:49.995Z",
+  "scanCount": 955,
   "config": {
     "githubToken": "",
     "payoutAddress": "github.com/juanmigueldacostaabella-boop",
@@ -10,11 +10,11 @@
     "minBountyUsd": 20
   },
   "metrics": {
-    "totalBountiesDetected": 73,
-    "totalBountyPoolUsd": 102112,
+    "totalBountiesDetected": 68,
+    "totalBountyPoolUsd": 100712,
     "solutionsGenerated": 66,
     "potentialEarningsUsd": 166278,
-    "prsSubmitted": 58
+    "prsSubmitted": 59
   },
   "activeBounties": [
     {
@@ -566,8 +566,10 @@
       "prBody": "## Proposed Solution for Issue #4428\n\n### Root Cause Analysis & Fix\nThe fused‑bias implementation incorrectly read the bias tensor when the weight matrix was width‑sharded across DRAM, leading to out‑of‑bounds reads and incorrect results. The fix replicates the bias for each width shard and uses the appropriate sharding layout before the kernel call, ensuring correct bias broadcasting for DRAM width‑sharded weights.\n\n### Proposed Code Patch\n```\n--- a/ttnn/operations/linear.py\n+++ b/ttnn/operations/linear.py\n@@\n-    if bias is not None:\n-        bias_tensor = bias\n+    if bias is not None:\n+        # When weight is width‑sharded across DRAM the bias must be replicated\n+        # per shard to match the sharding scheme. The previous implementation\n+        # read the bias directly, causing out‑of‑bounds reads on the device.\n+        if weight.memory_config().is_sharded() and weight.shard_spec().orientation == ttnn.ShardOrientation.WIDTH:\n+            # Replicate bias for each width shard\n+            shard_count = weight.shard_spec().grid[0]\n+            bias_tensor = ttnn.concat([bias] * shard_count, dim=0)\n+        else:\n+            bias_tensor = bias\n```\n\n---\n*Bounty Reward:* **$3000**\n*Payout Address (EVM / USDC / Base / Polygon / Arbitrum):* `0xBD856Da8AbD2e0720e0875a8bBb235a743fb653c`\n*Beneficiary Account:* @juanmigueldacostaabella-boop",
       "proposedCode": "--- a/ttnn/operations/linear.py\n+++ b/ttnn/operations/linear.py\n@@\n-    if bias is not None:\n-        bias_tensor = bias\n+    if bias is not None:\n+        # When weight is width‑sharded across DRAM the bias must be replicated\n+        # per shard to match the sharding scheme. The previous implementation\n+        # read the bias directly, causing out‑of‑bounds reads on the device.\n+        if weight.memory_config().is_sharded() and weight.shard_spec().orientation == ttnn.ShardOrientation.WIDTH:\n+            # Replicate bias for each width shard\n+            shard_count = weight.shard_spec().grid[0]\n+            bias_tensor = ttnn.concat([bias] * shard_count, dim=0)\n+        else:\n+            bias_tensor = bias",
       "explanation": "The fused‑bias implementation incorrectly read the bias tensor when the weight matrix was width‑sharded across DRAM, leading to out‑of‑bounds reads and incorrect results. The fix replicates the bias for each width shard and uses the appropriate sharding layout before the kernel call, ensuring correct bias broadcasting for DRAM width‑sharded weights.",
-      "status": "SOLUCIÓN_IA_REAL_LISTA",
-      "createdAt": "2026-12-11T01:57:44.316Z"
+      "status": "ENVIADO_A_GITHUB",
+      "createdAt": "2026-12-11T01:57:44.316Z",
+      "submittedAt": "2026-12-11T17:39:53.267Z",
+      "commentUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428#issuecomment-7629214482"
     },
     {
       "id": "7ba8304e-1258-4506-a1f7-29945900e602",
@@ -1338,6 +1340,14 @@
   ],
   "submittedClaims": [
     {
+      "id": "6889e3ce-9865-4f72-9518-5a2fc439684c",
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "issueNumber": 4428,
+      "rewardUsd": 3000,
+      "commentUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428#issuecomment-7629214482",
+      "submittedAt": "2026-12-11T17:39:53.463Z"
+    },
+    {
       "id": "175da38c-562e-4829-a2ae-a8b65656cc77",
       "repo": "alfrexo95/bounty-bot",
       "issueNumber": 132,
@@ -1803,6 +1813,31 @@
     }
   ],
   "logs": [
+    {
+      "time": "2026-12-11T17:39:53.465Z",
+      "level": "CLAIM",
+      "msg": "¡Solución enviada con éxito a zhangjiayang6835-cyber/bounty-plaza #4428! Recompensa en juego: $3000"
+    },
+    {
+      "time": "2026-12-11T17:39:52.623Z",
+      "level": "AUTO_SUBMIT",
+      "msg": "Modo 100% Autónomo: Reclamando bounty para zhangjiayang6835-cyber/bounty-plaza #4428..."
+    },
+    {
+      "time": "2026-12-11T17:39:52.623Z",
+      "level": "INFO",
+      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $100,712 USD."
+    },
+    {
+      "time": "2026-12-11T17:39:49.995Z",
+      "level": "INFO",
+      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
+    },
+    {
+      "time": "2026-12-11T17:39:49.994Z",
+      "level": "SYSTEM",
+      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
+    },
     {
       "time": "2026-12-11T01:57:47.190Z",
       "level": "CLAIM",
@@ -2277,31 +2312,6 @@
       "time": "2026-11-28T16:30:11.338Z",
       "level": "SYSTEM",
       "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-11-28T07:53:33.161Z",
-      "level": "CLAIM",
-      "msg": "¡Solución enviada con éxito a barryrwilson/Rimward #380! Recompensa en juego: $2500"
-    },
-    {
-      "time": "2026-11-28T07:53:32.360Z",
-      "level": "AUTO_SUBMIT",
-      "msg": "Modo 100% Autónomo: Reclamando bounty para barryrwilson/Rimward #380..."
-    },
-    {
-      "time": "2026-11-28T07:53:32.360Z",
-      "level": "SOLVER",
-      "msg": "Solución IA generada para barryrwilson/Rimward #380 ($2500 USD) [Validación / Tests]"
-    },
-    {
-      "time": "2026-11-28T07:53:30.247Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $87,592 USD."
-    },
-    {
-      "time": "2026-11-28T07:53:28.199Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
     }
   ]
 }
