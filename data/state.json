@@ -1,7 +1,7 @@
 {
   "startedAt": "2026-10-22T17:42:39.917Z",
-  "lastScanAt": "2026-12-12T08:56:42.732Z",
-  "scanCount": 956,
+  "lastScanAt": "2026-12-13T00:50:16.768Z",
+  "scanCount": 957,
   "config": {
     "githubToken": "",
     "payoutAddress": "github.com/juanmigueldacostaabella-boop",
@@ -11,7 +11,7 @@
   },
   "metrics": {
     "totalBountiesDetected": 72,
-    "totalBountyPoolUsd": 101047,
+    "totalBountyPoolUsd": 102114,
     "solutionsGenerated": 66,
     "potentialEarningsUsd": 166278,
     "prsSubmitted": 60
@@ -278,6 +278,32 @@
       "bodyPreview": "The default portfolio can show two different losses for the same 20% Big Tech shock. The preset uses the risk engine’s classification. The custom slider uses a different classification if the page’s initial `GET /universe` fails and its subsequent `/risk` request succeeds. **Rep"
     },
     {
+      "id": 6973521993,
+      "number": 11,
+      "title": "[Proof Bounty] Lean 4 per-depositor HK$800,000 ceiling & joint-account conservation theorem for Cap. 584 Deposit Protection",
+      "repo": "DUCKJAIII/hk-rules-mcp",
+      "htmlUrl": "https://github.com/DUCKJAIII/hk-rules-mcp/issues/11",
+      "rewardUsd": 800,
+      "category": "Validación / Tests",
+      "difficulty": "Fácil",
+      "createdAt": "2026-12-13T00:45:34Z",
+      "fullBody": "### Track: Async Lean 4 Proof Bounty (`Lean 4.36.0`, Zero `Mathlib` — `./scripts/check.sh`)\n\nOnce the Cap. 584 Deposit Protection Python rule lands (or implemented alongside it), formalize `HKRules/Rules/Cap584/DepositProtection.lean` and prove in `tests/Checks.lean` that protected payout per depositor per bank never exceeds `HK$800,000` (`80_000_000` cents) and never exceeds total eligible deposit principal.\n",
+      "bodyPreview": "### Track: Async Lean 4 Proof Bounty (`Lean 4.36.0`, Zero `Mathlib` — `./scripts/check.sh`) Once the Cap. 584 Deposit Protection Python rule lands (or implemented alongside it), formalize `HKRules/Rules/Cap584/DepositProtection.lean` and prove in `tests/Checks.lean` that protect"
+    },
+    {
+      "id": 6973518944,
+      "number": 10,
+      "title": "[Rule Bounty] Hong Kong Deposit Protection Scheme (Cap. 584) HK$800,000 per-bank limit & joint-account evaluator (Pure Python Tier 1)",
+      "repo": "DUCKJAIII/hk-rules-mcp",
+      "htmlUrl": "https://github.com/DUCKJAIII/hk-rules-mcp/issues/10",
+      "rewardUsd": 800,
+      "category": "Validación / Tests",
+      "difficulty": "Fácil",
+      "createdAt": "2026-12-13T00:45:15Z",
+      "fullBody": "### Track: Fast Rule Bounty (`Pure Python`, Zero Lean Required — `./scripts/check.sh --fast`)\n\nImplement the enhanced `HK$800,000` per-depositor, per-scheme-member-bank protection limit (Cap. 584, effective 1 Oct 2024), handling multi-account aggregation, joint-account equal-share defaults, and excluded `> 5-year` / structured deposits in `server/engine.py`.\n",
+      "bodyPreview": "### Track: Fast Rule Bounty (`Pure Python`, Zero Lean Required — `./scripts/check.sh --fast`) Implement the enhanced `HK$800,000` per-depositor, per-scheme-member-bank protection limit (Cap. 584, effective 1 Oct 2024), handling multi-account aggregation, joint-account equal-shar"
+    },
+    {
       "id": 6369033214,
       "number": 65472,
       "title": "[Bounty Proposal] Fix missing output_mem_config propagation and unpinned intermediate allocations in ttnn.binary_backward",
@@ -510,32 +536,6 @@
       "createdAt": "2026-11-16T09:32:04Z",
       "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/IES-BoilerRoom/MoveVM-bytecode-ability-checker/issues/2\n\n### 漏洞描述 / Description\n[Escrowed $600 USDC] Enforce linear resource drop safety across loop back-edges (`MoveVM-bytecode-ability-checker`)\n\n> **Automated CI Conformance Mirror Notice**: Automated `MoveVM Bytecode Verifier & Gas Meter Spec v1.4` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror.\n\n- **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev\n- **Funding Status**: Held in escrow — Reward: $600 USDC\n- **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/bgp-med-oscillation-verifier/issues/1\n\nCalibrate `MOVE_VERIFIER_MODE`, `ABILITY_LOCALS_SIGNATURE`, and `BORROW_GRAPH_GAS_KEY` in `move_verifier/reference_safety.py` across all 64 specification shards so `python3 suite/check_ability_constraints.py --strict-ci` exits `0`.\n\n### 积分币奖励 / Coin Reward\n750 coins\n\n### 真实赏金（USD）/ Real Reward\n$600\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/MoveVM-bytecode-ability-checker/issues/2 ### 漏洞描述 / Description [Escrowed $600 USDC] Enforce linear resource drop safety across loop back-edges (`MoveVM-bytecode-ability-checker`) > **Automated "
-    },
-    {
-      "id": 6418284864,
-      "number": 4364,
-      "title": "[Bounty] [Escrowed $600 USDC] Stabilize min-RTT filter window across shallow-buffer ECN m",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "htmlUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4364",
-      "rewardUsd": 600,
-      "category": "Validación / Tests",
-      "difficulty": "Fácil",
-      "createdAt": "2026-11-16T09:32:04Z",
-      "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/IES-BoilerRoom/tcp-bbrv3-pacing-verifier/issues/2\n\n### 漏洞描述 / Description\n[Escrowed $600 USDC] Stabilize min-RTT filter window across shallow-buffer ECN marking bursts (`tcp-bbrv3-pacing-verifier`)\n\n> **Automated CI Conformance Mirror Notice**: Automated `IETF draft-ietf-ccwg-bbr-01 Congestion Control` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror.\n\n- **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev\n- **Funding Status**: Held in escrow — Reward: $600 USDC\n- **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/MoveVM-bytecode-ability-checker/issues/1\n\nCalibrate `PACING_GAIN_CYCLE`, `BBR_INFLIGHT_HI_SCALE`, and `RTPROP_STAMP_WITNESS` in `congestion/bbr_bw_probe.py` across all 64 specification shards so `python3 ns_sim/validate_pacing_gain.py --strict-ci` exits `0`.\n\n### 积分币奖励 / Coin Reward\n750 coins\n\n### 真实赏金（USD）/ Real Reward\n$600\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/tcp-bbrv3-pacing-verifier/issues/2 ### 漏洞描述 / Description [Escrowed $600 USDC] Stabilize min-RTT filter window across shallow-buffer ECN marking bursts (`tcp-bbrv3-pacing-verifier`) > **Automate"
-    },
-    {
-      "id": 6449897012,
-      "number": 2,
-      "title": "[Escrowed $600 USDC] Eliminate ABA generation counter skew across heterogeneous ring capacities (`tokio-ringbuffer-seqcst-matrix`)",
-      "repo": "IES-BoilerRoom/tokio-ringbuffer-seqcst-matrix",
-      "htmlUrl": "https://github.com/IES-BoilerRoom/tokio-ringbuffer-seqcst-matrix/issues/2",
-      "rewardUsd": 600,
-      "category": "Validación / Tests",
-      "difficulty": "Fácil",
-      "createdAt": "2026-11-17T17:06:10Z",
-      "fullBody": "> **Automated CI Conformance Mirror Notice**: Automated `C11 / Rust Atomic Memory Model §SeqCst-Ring` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror.\n\n- **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev\n- **Funding Status**: Held in escrow — Reward: $600 USDC\n- **Companion Quorum Suite**: https://github.com/IES-BoilerRoom/rfc9421-http-signature-gateway/issues/1\n\nCalibrate `FENCE_ORDERING_MODEL`, `SEQCST_EPOCH_RESIDUE`, and `WRAP_MODULUS_ANCHOR` in `mpsc/seqcst_slot_ring.py` across all 64 specification shards so `python3 conformance/check_aba_epoch.py --strict-ci` exits `0`.",
-      "bodyPreview": "> **Automated CI Conformance Mirror Notice**: Automated `C11 / Rust Atomic Memory Model §SeqCst-Ring` multi-shard quorum issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev "
     }
   ],
   "solutions": [
@@ -1824,6 +1824,21 @@
   ],
   "logs": [
     {
+      "time": "2026-12-13T00:50:18.998Z",
+      "level": "INFO",
+      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $102,114 USD."
+    },
+    {
+      "time": "2026-12-13T00:50:16.768Z",
+      "level": "INFO",
+      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
+    },
+    {
+      "time": "2026-12-13T00:50:16.767Z",
+      "level": "SYSTEM",
+      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
+    },
+    {
       "time": "2026-12-12T08:56:45.799Z",
       "level": "CLAIM",
       "msg": "¡Solución enviada con éxito a zhangjiayang6835-cyber/bounty-plaza #4426! Recompensa en juego: $3000"
@@ -2307,21 +2322,6 @@
       "time": "2026-11-29T03:13:15.821Z",
       "level": "INFO",
       "msg": "Escaneo completado: 40 bounties activos con un pozo total de $86,882 USD."
-    },
-    {
-      "time": "2026-11-29T03:13:13.057Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-11-29T03:13:13.055Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-11-28T22:35:15.406Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $87,092 USD."
     }
   ]
 }
