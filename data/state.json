@@ -1,7 +1,7 @@
 {
   "startedAt": "2026-10-22T17:42:39.917Z",
-  "lastScanAt": "2026-12-16T18:21:55.998Z",
-  "scanCount": 963,
+  "lastScanAt": "2026-12-17T00:26:03.566Z",
+  "scanCount": 964,
   "config": {
     "githubToken": "",
     "payoutAddress": "github.com/juanmigueldacostaabella-boop",
@@ -10,8 +10,8 @@
     "minBountyUsd": 20
   },
   "metrics": {
-    "totalBountiesDetected": 73,
-    "totalBountyPoolUsd": 135012,
+    "totalBountiesDetected": 76,
+    "totalBountyPoolUsd": 136082,
     "solutionsGenerated": 68,
     "potentialEarningsUsd": 174278,
     "prsSubmitted": 62
@@ -265,6 +265,19 @@
       "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/digitopia376-sketch/bounty-board/issues/22 ### 漏洞描述 / Description [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t **P"
     },
     {
+      "id": 7064743430,
+      "number": 41,
+      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4478 — [Bounty] 🪙 [Web3] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza",
+      "repo": "saidanihocine063-lab/floky-board",
+      "htmlUrl": "https://github.com/saidanihocine063-lab/floky-board/issues/41",
+      "rewardUsd": 3000,
+      "category": "Bug Fix / Código",
+      "difficulty": "Medio",
+      "createdAt": "2026-12-16T22:45:15Z",
+      "fullBody": "Bounty: $3000\nLanguage: Python\nScore: 6531.3\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4478\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "bodyPreview": "Bounty: $3000 Language: Python Score: 6531.3 Link: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4478 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
+    },
+    {
       "id": 6087131747,
       "number": 463,
       "title": "TestTags test failure on main (Content.IntegrationTests.Tests.Access.AccessReaderTest.TestTags)",
@@ -499,6 +512,19 @@
       "bodyPreview": "🤖 **Bounty Encontrado en Web3** - **Título:** [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4431 — [Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, - **Monto:** $925 - **Plataforma:** Web3 - **Enlace:** [https://github.com/digitopia376-sketch"
     },
     {
+      "id": 7064744439,
+      "number": 43,
+      "title": "[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4477 — [Bounty] 🪙 [Web3] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#",
+      "repo": "saidanihocine063-lab/floky-board",
+      "htmlUrl": "https://github.com/saidanihocine063-lab/floky-board/issues/43",
+      "rewardUsd": 925,
+      "category": "Bug Fix / Código",
+      "difficulty": "Medio",
+      "createdAt": "2026-12-16T22:45:18Z",
+      "fullBody": "Bounty: $925\nLanguage: Python\nScore: 2013.8\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4477\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "bodyPreview": "Bounty: $925 Language: Python Score: 2013.8 Link: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4477 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
+    },
+    {
       "id": 6541529584,
       "number": 201,
       "title": "[Bug Bounty] Built-in ticker groups understate the default portfolio’s Big Tech stress loss by $800 on $10,000",
@@ -510,32 +536,6 @@
       "createdAt": "2026-11-22T10:53:54Z",
       "fullBody": "The default portfolio can show two different losses for the same 20% Big Tech shock. The preset uses the risk engine’s classification. The custom slider uses a different classification if the page’s initial `GET /universe` fails and its subsequent `/risk` request succeeds.\n\n**Reproduction**\n\n1. Use the web frontend’s default Balanced Tech & Crypto portfolio with a value of $10,000. The weights are NVDA 40%, MSFT 30%, GOOGL 20% and ETH-USD 10%.\n2. Simulate a failed `GET /universe` during startup while allowing `/risk` to succeed.\n3. In Stress tests, compare the built-in **Big Tech falls 20%** scenario with setting the custom **Big Tech** slider to −20%. Leave the other sliders at zero.\n\n| Initial universe response | Custom result | Expected loss |\n| --- | ---: | ---: |\n| Available | −18.0%, −$1,800 | −$1,800 |\n| Unavailable | −10.0%, −$1,000 | −$1,800 |\n\nThe engine includes NVDA, MSFT and GOOGL in Big Tech. Their combined $9,000 exposure loses $1,800. The frontend fallback puts NVDA in AI & Semiconductors, so the slider only shocks $5,000. The $800 difference is exactly 20% of the omitted NVDA position. AVGO is classified differently by the two lists as well. [Engine groups](https://github.com/Ayush441-python/AUREN/blob/7adde0bb14715b2ec0614cf71fbfcf9e5b302876/engine/universe.py#L84) · [Frontend groups](https://github.com/Ayush441-python/AUREN/blob/7adde0bb14715b2ec0614cf71fbfcf9e5b302876/frontend/app.js#L36)\n\n**Verification.** I used Codex to run the checked-out `loadUniverse()` and `applyCustomShock()` functions in Node 24.22.1 at `7adde0bb`. The test supplied synthetic successful/503 universe responses, the repository’s default weights, and the canonical groups imported from `engine.universe`. Both result strings in the table came from the actual frontend renderer. The run was offline.\n\n**Suggested fix.** Build the custom sliders and their calculation from the same group exposures returned by the successful `/risk` call. A regression test can run both startup paths and require that the custom and preset results agree for the default portfolio. [Custom calculation](https://github.com/Ayush441-python/AUREN/blob/7adde0bb14715b2ec0614cf71fbfcf9e5b302876/frontend/app.js#L493)",
       "bodyPreview": "The default portfolio can show two different losses for the same 20% Big Tech shock. The preset uses the risk engine’s classification. The custom slider uses a different classification if the page’s initial `GET /universe` fails and its subsequent `/risk` request succeeds. **Rep"
-    },
-    {
-      "id": 6973521993,
-      "number": 11,
-      "title": "[Proof Bounty] Lean 4 per-depositor HK$800,000 ceiling & joint-account conservation theorem for Cap. 584 Deposit Protection",
-      "repo": "DUCKJAIII/hk-rules-mcp",
-      "htmlUrl": "https://github.com/DUCKJAIII/hk-rules-mcp/issues/11",
-      "rewardUsd": 800,
-      "category": "Validación / Tests",
-      "difficulty": "Fácil",
-      "createdAt": "2026-12-13T00:45:34Z",
-      "fullBody": "### Track: Async Lean 4 Proof Bounty (`Lean 4.36.0`, Zero `Mathlib` — `./scripts/check.sh`)\n\nOnce the Cap. 584 Deposit Protection Python rule lands (or implemented alongside it), formalize `HKRules/Rules/Cap584/DepositProtection.lean` and prove in `tests/Checks.lean` that protected payout per depositor per bank never exceeds `HK$800,000` (`80_000_000` cents) and never exceeds total eligible deposit principal.\n",
-      "bodyPreview": "### Track: Async Lean 4 Proof Bounty (`Lean 4.36.0`, Zero `Mathlib` — `./scripts/check.sh`) Once the Cap. 584 Deposit Protection Python rule lands (or implemented alongside it), formalize `HKRules/Rules/Cap584/DepositProtection.lean` and prove in `tests/Checks.lean` that protect"
-    },
-    {
-      "id": 6973518944,
-      "number": 10,
-      "title": "[Rule Bounty] Hong Kong Deposit Protection Scheme (Cap. 584) HK$800,000 per-bank limit & joint-account evaluator (Pure Python Tier 1)",
-      "repo": "DUCKJAIII/hk-rules-mcp",
-      "htmlUrl": "https://github.com/DUCKJAIII/hk-rules-mcp/issues/10",
-      "rewardUsd": 800,
-      "category": "Validación / Tests",
-      "difficulty": "Fácil",
-      "createdAt": "2026-12-13T00:45:15Z",
-      "fullBody": "### Track: Fast Rule Bounty (`Pure Python`, Zero Lean Required — `./scripts/check.sh --fast`)\n\nImplement the enhanced `HK$800,000` per-depositor, per-scheme-member-bank protection limit (Cap. 584, effective 1 Oct 2024), handling multi-account aggregation, joint-account equal-share defaults, and excluded `> 5-year` / structured deposits in `server/engine.py`.\n",
-      "bodyPreview": "### Track: Fast Rule Bounty (`Pure Python`, Zero Lean Required — `./scripts/check.sh --fast`) Implement the enhanced `HK$800,000` per-depositor, per-scheme-member-bank protection limit (Cap. 584, effective 1 Oct 2024), handling multi-account aggregation, joint-account equal-shar"
     }
   ],
   "solutions": [
@@ -1840,6 +1840,21 @@
   ],
   "logs": [
     {
+      "time": "2026-12-17T00:26:05.652Z",
+      "level": "INFO",
+      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $136,082 USD."
+    },
+    {
+      "time": "2026-12-17T00:26:03.566Z",
+      "level": "INFO",
+      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
+    },
+    {
+      "time": "2026-12-17T00:26:03.564Z",
+      "level": "SYSTEM",
+      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
+    },
+    {
       "time": "2026-12-16T18:22:01.291Z",
       "level": "CLAIM",
       "msg": "¡Solución enviada con éxito a digitopia376-sketch/bounty-board #36! Recompensa en juego: $5000"
@@ -2323,21 +2338,6 @@
       "time": "2026-12-04T08:26:35.610Z",
       "level": "INFO",
       "msg": "Escaneo completado: 40 bounties activos con un pozo total de $86,707 USD."
-    },
-    {
-      "time": "2026-12-04T08:26:33.040Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-12-04T08:26:33.039Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-12-03T13:54:22.025Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $86,891 USD."
     }
   ]
 }
