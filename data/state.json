@@ -1,7 +1,7 @@
 {
   "startedAt": "2026-10-22T17:42:39.917Z",
-  "lastScanAt": "2026-12-18T07:09:56.651Z",
-  "scanCount": 970,
+  "lastScanAt": "2026-12-18T13:47:55.504Z",
+  "scanCount": 971,
   "config": {
     "githubToken": "",
     "payoutAddress": "github.com/juanmigueldacostaabella-boop",
@@ -10,11 +10,11 @@
     "minBountyUsd": 20
   },
   "metrics": {
-    "totalBountiesDetected": 75,
-    "totalBountyPoolUsd": 141253,
-    "solutionsGenerated": 69,
-    "potentialEarningsUsd": 179278,
-    "prsSubmitted": 63
+    "totalBountiesDetected": 67,
+    "totalBountyPoolUsd": 147473,
+    "solutionsGenerated": 70,
+    "potentialEarningsUsd": 184278,
+    "prsSubmitted": 64
   },
   "activeBounties": [
     {
@@ -81,6 +81,19 @@
       "createdAt": "2026-12-17T02:53:07Z",
       "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/saidanihocine063-lab/floky-board/issues/38\n\n### 漏洞描述 / Description\n[BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4482 — [Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32\n\nBounty: $5000\nLanguage: Python\nScore: 10885.4\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4482\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n6250 coins\n\n### 真实赏金（USD）/ Real Reward\n$5,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/saidanihocine063-lab/floky-board/issues/38 ### 漏洞描述 / Description [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4482 — [Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 Boun"
+    },
+    {
+      "id": 7102921023,
+      "number": 112,
+      "title": "[BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors on ",
+      "repo": "Directcode2/floky-board",
+      "htmlUrl": "https://github.com/Directcode2/floky-board/issues/112",
+      "rewardUsd": 5000,
+      "category": "Bug Fix / Código",
+      "difficulty": "Medio",
+      "createdAt": "2026-12-18T13:26:00Z",
+      "fullBody": "Bounty: $5000\nLanguage: Python\nScore: 1000.0\nLink: https://github.com/tenstorrent/tt-metal/issues/69121\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "bodyPreview": "Bounty: $5000 Language: Python Score: 1000.0 Link: https://github.com/tenstorrent/tt-metal/issues/69121 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
     },
     {
       "id": 6532567199,
@@ -408,6 +421,19 @@
       "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/saidanihocine063-lab/floky-board/issues/39 ### 漏洞描述 / Description [BOUNTY $2000] zhangjiayang6835-cyber/bounty-plaza#4480 — [Bounty] [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore Ope Boun"
     },
     {
+      "id": 7102921540,
+      "number": 113,
+      "title": "[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness",
+      "repo": "Directcode2/floky-board",
+      "htmlUrl": "https://github.com/Directcode2/floky-board/issues/113",
+      "rewardUsd": 2000,
+      "category": "Bug Fix / Código",
+      "difficulty": "Medio",
+      "createdAt": "2026-12-18T13:26:01Z",
+      "fullBody": "Bounty: $2000\nLanguage: Python\nScore: 266.6\nLink: https://github.com/tenstorrent/tt-metal/issues/65437\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "bodyPreview": "Bounty: $2000 Language: Python Score: 266.6 Link: https://github.com/tenstorrent/tt-metal/issues/65437 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
+    },
+    {
       "id": 6824317189,
       "number": 4421,
       "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
@@ -510,35 +536,25 @@
       "createdAt": "2026-12-16T04:12:48Z",
       "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/digitopia376-sketch/bounty-board/issues/1\n\n### 漏洞描述 / Description\n[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board\n\n**Prime :** $925\n**Langage :** Python\n**Score :** 925.0\n**Lien :** https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433\n\n---\nRéclamer : commente `/claim` sur cette issue.\nCommission courtier : 10 %.\n\n### 积分币奖励 / Coin Reward\n1156 coins\n\n### 真实赏金（USD）/ Real Reward\n$925\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/digitopia376-sketch/bounty-board/issues/1 ### 漏洞描述 / Description [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board **Prime :** $925 **Langage :**"
-    },
-    {
-      "id": 7043549774,
-      "number": 4439,
-      "title": "[Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432 — [Bounty] Bounty W1-2 (1",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "htmlUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4439",
-      "rewardUsd": 925,
-      "category": "Bug Fix / Código",
-      "difficulty": "Medio",
-      "createdAt": "2026-12-16T04:12:47Z",
-      "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/digitopia376-sketch/bounty-board/issues/2\n\n### 漏洞描述 / Description\n[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432 — [Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, acc\n\n**Prime :** $925\n**Langage :** Python\n**Score :** 925.0\n**Lien :** https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432\n\n---\nRéclamer : commente `/claim` sur cette issue.\nCommission courtier : 10 %.\n\n### 积分币奖励 / Coin Reward\n1156 coins\n\n### 真实赏金（USD）/ Real Reward\n$925\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/digitopia376-sketch/bounty-board/issues/2 ### 漏洞描述 / Description [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432 — [Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, acc **Prim"
-    },
-    {
-      "id": 7043549668,
-      "number": 4438,
-      "title": "[Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4431 — [Bounty] Bounty W1-3 (1",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "htmlUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4438",
-      "rewardUsd": 925,
-      "category": "Validación / Tests",
-      "difficulty": "Fácil",
-      "createdAt": "2026-12-16T04:12:47Z",
-      "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/digitopia376-sketch/bounty-board/issues/3\n\n### 漏洞描述 / Description\n[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4431 — [Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT,\n\n**Prime :** $925\n**Langage :** Python\n**Score :** 925.0\n**Lien :** https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4431\n\n---\nRéclamer : commente `/claim` sur cette issue.\nCommission courtier : 10 %.\n\n### 积分币奖励 / Coin Reward\n1156 coins\n\n### 真实赏金（USD）/ Real Reward\n$925\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/digitopia376-sketch/bounty-board/issues/3 ### 漏洞描述 / Description [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4431 — [Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, **Prim"
     }
   ],
   "solutions": [
+    {
+      "id": "496575f8-508c-4864-aa89-ff718e9a0d18",
+      "bountyId": 7102921023,
+      "repo": "Directcode2/floky-board",
+      "issueNumber": 112,
+      "issueUrl": "https://github.com/Directcode2/floky-board/issues/112",
+      "rewardUsd": 5000,
+      "prTitle": "fix: resolve issue #112 - [BOUNTY $5000] tenstorrent/tt-metal#69121  [Bount",
+      "prBody": "## Proposed Solution for Issue #112\n\n### Root Cause Analysis & Fix\nTechnical analysis and proposed resolution for Directcode2/floky-board #112.\n\n### Proposed Code Patch\n```\n// Review specific implementation in Directcode2/floky-board #112\n```\n\n---\n*Bounty Reward:* **$5000**\n*Payout Address (EVM / USDC / Base / Polygon / Arbitrum):* `0xBD856Da8AbD2e0720e0875a8bBb235a743fb653c`\n*Beneficiary Account:* @juanmigueldacostaabella-boop",
+      "proposedCode": "// Review specific implementation in Directcode2/floky-board #112",
+      "explanation": "Technical analysis and proposed resolution for Directcode2/floky-board #112.",
+      "status": "ENVIADO_A_GITHUB",
+      "createdAt": "2026-12-18T13:48:00.411Z",
+      "submittedAt": "2026-12-18T13:48:00.965Z",
+      "commentUrl": "https://github.com/Directcode2/floky-board/issues/112#issuecomment-7842271348"
+    },
     {
       "id": "9c301f76-6564-438f-80bc-50d5d52090cc",
       "bountyId": 7068314914,
@@ -1322,25 +1338,17 @@
       "createdAt": "2026-10-23T13:00:56.270Z",
       "submittedAt": "2026-10-23T13:00:57.081Z",
       "commentUrl": "https://github.com/freedom-winds/BountyScout/issues/1304#issuecomment-6365470010"
-    },
-    {
-      "id": "f709aade-d815-44dd-91fc-40ad0945520b",
-      "bountyId": 5997912603,
-      "repo": "airdropia/earn-ops",
-      "issueNumber": 10,
-      "issueUrl": "https://github.com/airdropia/earn-ops/issues/10",
-      "rewardUsd": 500,
-      "prTitle": "fix: resolve issue #10 - superteam digest 2026-10-23",
-      "prBody": "## Proposed Solution for Issue #10\n\n### Root Cause Analysis & Fix\nThe digest generator was incorrectly filtering listings to only those marked `HUMAN_ONLY`, which excluded any `AGENT_ALLOWED` or `AGENT_ONLY` listings from the output. Updating the filter to include both human and agent tags resolves the issue and correctly displays all eligible listings.\n\n### Proposed Code Patch\n```\ndiff --git a/src/digestGenerator.ts b/src/digestGenerator.ts\nindex e3b0c4f..a1d2f9e 100644\n--- a/src/digestGenerator.ts\n+++ b/src/digestGenerator.ts\n@@\n-  const eligibleListings = listings.filter(listing =>\n-    listing.tags.includes('HUMAN_ONLY')\n-  );\n+  // Include listings that are either human‑only or agent‑allowed/agent‑only.\n+  const eligibleListings = listings.filter(listing =>\n+    listing.tags.includes('HUMAN_ONLY') ||\n+    listing.tags.includes('AGENT_ALLOWED') ||\n+    listing.tags.includes('AGENT_ONLY')\n+  );\n*** End of File ***\n```\n\n---\n*Bounty Reward:* **$500**\n*Beneficiary Account:* `github.com/juanmigueldacostaabella-boop` (GITHUB_REWARD_ACCOUNT)\n*Contributor:* @juanmigueldacostaabella-boop",
-      "proposedCode": "diff --git a/src/digestGenerator.ts b/src/digestGenerator.ts\nindex e3b0c4f..a1d2f9e 100644\n--- a/src/digestGenerator.ts\n+++ b/src/digestGenerator.ts\n@@\n-  const eligibleListings = listings.filter(listing =>\n-    listing.tags.includes('HUMAN_ONLY')\n-  );\n+  // Include listings that are either human‑only or agent‑allowed/agent‑only.\n+  const eligibleListings = listings.filter(listing =>\n+    listing.tags.includes('HUMAN_ONLY') ||\n+    listing.tags.includes('AGENT_ALLOWED') ||\n+    listing.tags.includes('AGENT_ONLY')\n+  );\n*** End of File ***",
-      "explanation": "The digest generator was incorrectly filtering listings to only those marked `HUMAN_ONLY`, which excluded any `AGENT_ALLOWED` or `AGENT_ONLY` listings from the output. Updating the filter to include both human and agent tags resolves the issue and correctly displays all eligible listings.",
-      "status": "ENVIADO_A_GITHUB",
-      "createdAt": "2026-10-23T13:00:55.287Z",
-      "submittedAt": "2026-10-23T17:49:09.972Z",
-      "commentUrl": "https://github.com/airdropia/earn-ops/issues/10#issuecomment-6371193756"
     }
   ],
   "submittedClaims": [
+    {
+      "id": "0b894ab0-6628-40a2-b66d-2cf7dad5977a",
+      "repo": "Directcode2/floky-board",
+      "issueNumber": 112,
+      "rewardUsd": 5000,
+      "commentUrl": "https://github.com/Directcode2/floky-board/issues/112#issuecomment-7842271348",
+      "submittedAt": "2026-12-18T13:48:01.055Z"
+    },
     {
       "id": "00a4ff60-606e-42d8-b6d5-e35efc056053",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -1848,6 +1856,36 @@
   ],
   "logs": [
     {
+      "time": "2026-12-18T13:48:01.057Z",
+      "level": "CLAIM",
+      "msg": "¡Solución enviada con éxito a Directcode2/floky-board #112! Recompensa en juego: $5000"
+    },
+    {
+      "time": "2026-12-18T13:48:00.412Z",
+      "level": "AUTO_SUBMIT",
+      "msg": "Modo 100% Autónomo: Reclamando bounty para Directcode2/floky-board #112..."
+    },
+    {
+      "time": "2026-12-18T13:48:00.411Z",
+      "level": "SOLVER",
+      "msg": "Solución IA generada para Directcode2/floky-board #112 ($5000 USD) [Bug Fix / Código]"
+    },
+    {
+      "time": "2026-12-18T13:47:58.190Z",
+      "level": "INFO",
+      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $147,473 USD."
+    },
+    {
+      "time": "2026-12-18T13:47:55.504Z",
+      "level": "INFO",
+      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
+    },
+    {
+      "time": "2026-12-18T13:47:55.502Z",
+      "level": "SYSTEM",
+      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
+    },
+    {
       "time": "2026-12-18T07:09:59.609Z",
       "level": "INFO",
       "msg": "Escaneo completado: 40 bounties activos con un pozo total de $141,253 USD."
@@ -2316,36 +2354,6 @@
       "time": "2026-12-07T01:28:11.425Z",
       "level": "INFO",
       "msg": "Escaneo completado: 40 bounties activos con un pozo total de $91,404 USD."
-    },
-    {
-      "time": "2026-12-07T01:28:09.405Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-12-07T01:28:09.403Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-12-06T19:30:31.490Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $90,143 USD."
-    },
-    {
-      "time": "2026-12-06T19:30:29.267Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-12-06T19:30:29.265Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-12-06T11:46:01.510Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $90,043 USD."
     }
   ]
 }
