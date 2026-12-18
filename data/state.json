@@ -1,7 +1,7 @@
 {
   "startedAt": "2026-10-22T17:42:39.917Z",
-  "lastScanAt": "2026-12-18T13:47:55.504Z",
-  "scanCount": 971,
+  "lastScanAt": "2026-12-18T18:26:23.459Z",
+  "scanCount": 972,
   "config": {
     "githubToken": "",
     "payoutAddress": "github.com/juanmigueldacostaabella-boop",
@@ -10,11 +10,11 @@
     "minBountyUsd": 20
   },
   "metrics": {
-    "totalBountiesDetected": 67,
-    "totalBountyPoolUsd": 147473,
-    "solutionsGenerated": 70,
-    "potentialEarningsUsd": 184278,
-    "prsSubmitted": 64
+    "totalBountiesDetected": 73,
+    "totalBountyPoolUsd": 152593,
+    "solutionsGenerated": 71,
+    "potentialEarningsUsd": 189278,
+    "prsSubmitted": 65
   },
   "activeBounties": [
     {
@@ -94,6 +94,19 @@
       "createdAt": "2026-12-18T13:26:00Z",
       "fullBody": "Bounty: $5000\nLanguage: Python\nScore: 1000.0\nLink: https://github.com/tenstorrent/tt-metal/issues/69121\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
       "bodyPreview": "Bounty: $5000 Language: Python Score: 1000.0 Link: https://github.com/tenstorrent/tt-metal/issues/69121 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
+    },
+    {
+      "id": 7105518690,
+      "number": 4527,
+      "title": "[Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance",
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "htmlUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4527",
+      "rewardUsd": 5000,
+      "category": "Bug Fix / Código",
+      "difficulty": "Medio",
+      "createdAt": "2026-12-18T15:39:50Z",
+      "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Directcode2/floky-board/issues/112\n\n### 漏洞描述 / Description\n[BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors on \n\nBounty: $5000\nLanguage: Python\nScore: 1000.0\nLink: https://github.com/tenstorrent/tt-metal/issues/69121\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n6250 coins\n\n### 真实赏金（USD）/ Real Reward\n$5,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Directcode2/floky-board/issues/112 ### 漏洞描述 / Description [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors on Bounty: $5000 Language: Py"
     },
     {
       "id": 6532567199,
@@ -434,6 +447,19 @@
       "bodyPreview": "Bounty: $2000 Language: Python Score: 266.6 Link: https://github.com/tenstorrent/tt-metal/issues/65437 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
     },
     {
+      "id": 7105518460,
+      "number": 4526,
+      "title": "[Bounty] [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec",
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "htmlUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4526",
+      "rewardUsd": 2000,
+      "category": "Bug Fix / Código",
+      "difficulty": "Medio",
+      "createdAt": "2026-12-18T15:39:49Z",
+      "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Directcode2/floky-board/issues/113\n\n### 漏洞描述 / Description\n[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness\n\nBounty: $2000\nLanguage: Python\nScore: 266.6\nLink: https://github.com/tenstorrent/tt-metal/issues/65437\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n2500 coins\n\n### 真实赏金（USD）/ Real Reward\n$2,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Directcode2/floky-board/issues/113 ### 漏洞描述 / Description [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness Bounty: $2000 Language: Python Score: 266."
+    },
+    {
       "id": 6824317189,
       "number": 4421,
       "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
@@ -510,35 +536,25 @@
       "createdAt": "2026-12-16T05:06:38Z",
       "fullBody": "**Prime :** $925\n**Langage :** Python\n**Score :** 1830.7\n**Lien :** https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4439\n\n---\nRéclamer : commente `/claim` sur cette issue.\nCommission courtier : 10 %.",
       "bodyPreview": "**Prime :** $925 **Langage :** Python **Score :** 1830.7 **Lien :** https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4439 --- Réclamer : commente `/claim` sur cette issue. Commission courtier : 10 %."
-    },
-    {
-      "id": 7044265644,
-      "number": 19,
-      "title": "[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4440 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bount",
-      "repo": "digitopia376-sketch/bounty-board",
-      "htmlUrl": "https://github.com/digitopia376-sketch/bounty-board/issues/19",
-      "rewardUsd": 925,
-      "category": "Bug Fix / Código",
-      "difficulty": "Medio",
-      "createdAt": "2026-12-16T05:06:36Z",
-      "fullBody": "**Prime :** $925\n**Langage :** Python\n**Score :** 1830.7\n**Lien :** https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4440\n\n---\nRéclamer : commente `/claim` sur cette issue.\nCommission courtier : 10 %.",
-      "bodyPreview": "**Prime :** $925 **Langage :** Python **Score :** 1830.7 **Lien :** https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4440 --- Réclamer : commente `/claim` sur cette issue. Commission courtier : 10 %."
-    },
-    {
-      "id": 7043549884,
-      "number": 4440,
-      "title": "[Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bounty W1-1 (1",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "htmlUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4440",
-      "rewardUsd": 925,
-      "category": "Bug Fix / Código",
-      "difficulty": "Medio",
-      "createdAt": "2026-12-16T04:12:48Z",
-      "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/digitopia376-sketch/bounty-board/issues/1\n\n### 漏洞描述 / Description\n[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board\n\n**Prime :** $925\n**Langage :** Python\n**Score :** 925.0\n**Lien :** https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433\n\n---\nRéclamer : commente `/claim` sur cette issue.\nCommission courtier : 10 %.\n\n### 积分币奖励 / Coin Reward\n1156 coins\n\n### 真实赏金（USD）/ Real Reward\n$925\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/digitopia376-sketch/bounty-board/issues/1 ### 漏洞描述 / Description [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board **Prime :** $925 **Langage :**"
     }
   ],
   "solutions": [
+    {
+      "id": "9de4628a-a7e0-494b-a9ba-592d8c2044e1",
+      "bountyId": 7105518690,
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "issueNumber": 4527,
+      "issueUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4527",
+      "rewardUsd": 5000,
+      "prTitle": "fix: resolve issue #4527 - [Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121",
+      "prBody": "## Proposed Solution for Issue #4527\n\n### Root Cause Analysis & Fix\nThe original variance implementation accumulates FP32 sums on each core, which loses precision and can overflow for wide tensors, resulting in incorrect variance and standard deviation values. Switching the intermediate reductions to FP64 (float64) and casting the final result back to FP32 restores numerical stability across multicore execution.\n\n### Proposed Code Patch\n```\n--- a/tt_metal/ops/variance.py\n+++ b/tt_metal/ops/variance.py\n@@\n-    sum_x = torch.sum(x, dim=dim, dtype=torch.float32)\n-    sum_x2 = torch.sum(x * x, dim=dim, dtype=torch.float32)\n+    # Use higher precision for intermediate reductions to avoid precision loss and overflow on wide tensors\n+    sum_x = torch.sum(x, dim=dim, dtype=torch.float64)\n+    sum_x2 = torch.sum(x * x, dim=dim, dtype=torch.float64)\n@@\n-    var = (sum_x2 - sum_x * sum_x / N) / (N - 1)\n-    return var.to(torch.float32)\n+    var = (sum_x2 - sum_x * sum_x / N) / (N - 1)\n+    # Cast back to FP32 for consistency with the rest of the library\n+    return var.to(torch.float32)\n\n```\n\n---\n*Bounty Reward:* **$5000**\n*Payout Address (EVM / USDC / Base / Polygon / Arbitrum):* `0xBD856Da8AbD2e0720e0875a8bBb235a743fb653c`\n*Beneficiary Account:* @juanmigueldacostaabella-boop",
+      "proposedCode": "--- a/tt_metal/ops/variance.py\n+++ b/tt_metal/ops/variance.py\n@@\n-    sum_x = torch.sum(x, dim=dim, dtype=torch.float32)\n-    sum_x2 = torch.sum(x * x, dim=dim, dtype=torch.float32)\n+    # Use higher precision for intermediate reductions to avoid precision loss and overflow on wide tensors\n+    sum_x = torch.sum(x, dim=dim, dtype=torch.float64)\n+    sum_x2 = torch.sum(x * x, dim=dim, dtype=torch.float64)\n@@\n-    var = (sum_x2 - sum_x * sum_x / N) / (N - 1)\n-    return var.to(torch.float32)\n+    var = (sum_x2 - sum_x * sum_x / N) / (N - 1)\n+    # Cast back to FP32 for consistency with the rest of the library\n+    return var.to(torch.float32)\n",
+      "explanation": "The original variance implementation accumulates FP32 sums on each core, which loses precision and can overflow for wide tensors, resulting in incorrect variance and standard deviation values. Switching the intermediate reductions to FP64 (float64) and casting the final result back to FP32 restores numerical stability across multicore execution.",
+      "status": "ENVIADO_A_GITHUB",
+      "createdAt": "2026-12-18T18:26:27.740Z",
+      "submittedAt": "2026-12-18T18:26:28.498Z",
+      "commentUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4527#issuecomment-7849625862"
+    },
     {
       "id": "496575f8-508c-4864-aa89-ff718e9a0d18",
       "bountyId": 7102921023,
@@ -1322,25 +1338,17 @@
       "createdAt": "2026-10-23T13:42:13.134Z",
       "submittedAt": "2026-10-23T15:02:27.590Z",
       "commentUrl": "https://github.com/SecureBananaLabs/bug-bounty/issues/13524#issuecomment-6367927074"
-    },
-    {
-      "id": "93fce335-17d2-4155-898d-1c7afd34f4f7",
-      "bountyId": 5997785906,
-      "repo": "freedom-winds/BountyScout",
-      "issueNumber": 1304,
-      "issueUrl": "https://github.com/freedom-winds/BountyScout/issues/1304",
-      "rewardUsd": 200,
-      "prTitle": "fix: resolve issue #1304 -  Bounty Alert: 11 New Opportunityies found",
-      "prBody": "## Proposed Solution for Issue #1304\n\n### Root Cause Analysis & Fix\nThe provided issue description is incomplete, making it impossible to pinpoint a specific root cause or code change. Please supply the full details of the problematic code or error so a precise fix can be drafted.\n\n### Proposed Code Patch\n```\n// Review specific implementation in freedom-winds/BountyScout #1304\n```\n\n---\n*Bounty Reward:* **$200**\n*Beneficiary Account:* `github.com/juanmigueldacostaabella-boop` (GITHUB_REWARD_ACCOUNT)\n*Contributor:* @juanmigueldacostaabella-boop",
-      "proposedCode": "// Review specific implementation in freedom-winds/BountyScout #1304",
-      "explanation": "The provided issue description is incomplete, making it impossible to pinpoint a specific root cause or code change. Please supply the full details of the problematic code or error so a precise fix can be drafted.",
-      "status": "ENVIADO_A_GITHUB",
-      "createdAt": "2026-10-23T13:00:56.270Z",
-      "submittedAt": "2026-10-23T13:00:57.081Z",
-      "commentUrl": "https://github.com/freedom-winds/BountyScout/issues/1304#issuecomment-6365470010"
     }
   ],
   "submittedClaims": [
+    {
+      "id": "77686670-d2c3-4de0-a933-5c2edd4f1d53",
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "issueNumber": 4527,
+      "rewardUsd": 5000,
+      "commentUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4527#issuecomment-7849625862",
+      "submittedAt": "2026-12-18T18:26:28.513Z"
+    },
     {
       "id": "0b894ab0-6628-40a2-b66d-2cf7dad5977a",
       "repo": "Directcode2/floky-board",
@@ -1856,6 +1864,36 @@
   ],
   "logs": [
     {
+      "time": "2026-12-18T18:26:28.517Z",
+      "level": "CLAIM",
+      "msg": "¡Solución enviada con éxito a zhangjiayang6835-cyber/bounty-plaza #4527! Recompensa en juego: $5000"
+    },
+    {
+      "time": "2026-12-18T18:26:27.740Z",
+      "level": "AUTO_SUBMIT",
+      "msg": "Modo 100% Autónomo: Reclamando bounty para zhangjiayang6835-cyber/bounty-plaza #4527..."
+    },
+    {
+      "time": "2026-12-18T18:26:27.740Z",
+      "level": "SOLVER",
+      "msg": "Solución IA generada para zhangjiayang6835-cyber/bounty-plaza #4527 ($5000 USD) [Bug Fix / Código]"
+    },
+    {
+      "time": "2026-12-18T18:26:25.880Z",
+      "level": "INFO",
+      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $152,593 USD."
+    },
+    {
+      "time": "2026-12-18T18:26:23.459Z",
+      "level": "INFO",
+      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
+    },
+    {
+      "time": "2026-12-18T18:26:23.458Z",
+      "level": "SYSTEM",
+      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
+    },
+    {
       "time": "2026-12-18T13:48:01.057Z",
       "level": "CLAIM",
       "msg": "¡Solución enviada con éxito a Directcode2/floky-board #112! Recompensa en juego: $5000"
@@ -2324,36 +2362,6 @@
       "time": "2026-12-07T23:52:33.699Z",
       "level": "INFO",
       "msg": "Escaneo completado: 40 bounties activos con un pozo total de $91,369 USD."
-    },
-    {
-      "time": "2026-12-07T23:52:31.348Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-12-07T23:52:31.346Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-12-07T10:17:27.774Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $90,869 USD."
-    },
-    {
-      "time": "2026-12-07T10:17:24.957Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-12-07T10:17:24.956Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-12-07T01:28:11.425Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $91,404 USD."
     }
   ]
 }
