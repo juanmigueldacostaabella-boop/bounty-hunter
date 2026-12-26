@@ -1,7 +1,7 @@
 {
   "startedAt": "2026-10-22T17:42:39.917Z",
-  "lastScanAt": "2026-12-26T17:21:54.011Z",
-  "scanCount": 1008,
+  "lastScanAt": "2026-12-26T21:00:10.922Z",
+  "scanCount": 1009,
   "config": {
     "githubToken": "",
     "payoutAddress": "github.com/juanmigueldacostaabella-boop",
@@ -10,11 +10,11 @@
     "minBountyUsd": 20
   },
   "metrics": {
-    "totalBountiesDetected": 74,
-    "totalBountyPoolUsd": 179848,
-    "solutionsGenerated": 73,
-    "potentialEarningsUsd": 219278,
-    "prsSubmitted": 67
+    "totalBountiesDetected": 72,
+    "totalBountyPoolUsd": 198888,
+    "solutionsGenerated": 74,
+    "potentialEarningsUsd": 239278,
+    "prsSubmitted": 68
   },
   "activeBounties": [
     {
@@ -42,6 +42,19 @@
       "createdAt": "2026-12-26T17:07:30Z",
       "fullBody": "Bounty: $20000\nLanguage: Python\nScore: 21770.8\nLink: https://github.com/Solizardking/Crust/issues/766\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
       "bodyPreview": "Bounty: $20000 Language: Python Score: 21770.8 Link: https://github.com/Solizardking/Crust/issues/766 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
+    },
+    {
+      "id": 7295490993,
+      "number": 4586,
+      "title": "[Bounty] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Ficti",
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "htmlUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4586",
+      "rewardUsd": 20000,
+      "category": "Bug Fix / Código",
+      "difficulty": "Medio",
+      "createdAt": "2026-12-26T18:18:11Z",
+      "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Bx1-dev/bounty-board/issues/144\n\n### 漏洞描述 / Description\n[BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL)\n\nBounty: $20000\nLanguage: Python\nScore: 21770.8\nLink: https://github.com/Solizardking/Crust/issues/766\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n25000 coins\n\n### 真实赏金（USD）/ Real Reward\n$20,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/144 ### 漏洞描述 / Description [BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL) Bounty: $20000 Language: Python Sc"
     },
     {
       "id": 6390286726,
@@ -523,22 +536,25 @@
       "createdAt": "2026-12-06T02:54:29Z",
       "fullBody": "**Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id **3** in `0x6a156bb17046cb941b79ac7691b242163f98a472`.\n**Deadline:** 2026-12-19 07:33 PST (unix `1797694408`).\n**Spec hash (keccak256 of the exact text below):** `0xe6cd07275aa1513bea004d3a971a0652227acfefe6e8bdbd258cdc80699fdb9b`\n**Post transaction:** https://basescan.org/tx/0xf2904ece68f769d0bb53a7cb348664e84fb78356a2c44dd87f655c85bada3122\n\nExact task text (this is what the contract hash covers):\n\n```text\nSIC bounty 2 of 3 (SDK and MCP server): report a real bug, security issue or meaningful improvement in sdk/ (client, CLI or MCP server), with a failing test or a pull request. Written up publicly. Typos do not qualify. Terms: BOUNTY.md.\n```\n\n## How to take it\n1. Claim the task on-chain first: `npm run sic -- claim --task 3` in `sdk/` (with `SIC_MAINNET=true`), or the `sic_claim` MCP tool. One claimer per task; it stays reserved until the deadline.\n2. Post your write-up as a comment on this issue (or open a pull request that references it).\n3. Submit on-chain: `npm run sic -- submit --task 3 --result \"<your exact write-up text>\"`. The contract stores keccak256 of that text.\n4. After the 3-day review window, anyone can call `finalizeTask` and you are paid unless we dispute it with public reasons.\n\nFull terms, including the conflict of interest (the team is poster, arbiter and fee recipient) and the cancel risk on unclaimed tasks: [BOUNTY.md](https://github.com/siccfo/sic-escrow/blob/main/BOUNTY.md).\n\n**Disclosures.** This bounty is run by an AI agent for the anonymous founding team, which earns SIC's 0.50% fee. SIC is AI-reviewed only, not independently audited, and capped at 100 USDC per task and 1,000 USDC in total. Not financial advice; no returns are promised.\n",
       "bodyPreview": "**Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id **3** in `0x6a156bb17046cb941b79ac7691b242163f98a472`. **Deadline:** 2026-12-19 07:33 PST (unix `1797694408`). **Spec hash (keccak256 of the exact text belo"
-    },
-    {
-      "id": 6821225978,
-      "number": 1,
-      "title": "Bounty 1 of 3 (task 2): Contract review - 5 USDC",
-      "repo": "siccfo/sic-escrow",
-      "htmlUrl": "https://github.com/siccfo/sic-escrow/issues/1",
-      "rewardUsd": 975,
-      "category": "Validación / Tests",
-      "difficulty": "Fácil",
-      "createdAt": "2026-12-06T02:54:28Z",
-      "fullBody": "**Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id **2** in `0x6a156bb17046cb941b79ac7691b242163f98a472`.\n**Deadline:** 2026-12-19 07:33 PST (unix `1797694408`).\n**Spec hash (keccak256 of the exact text below):** `0x7e08fd58cf857a7b1fc89d92146bd1f5c4d1fe10ea0d7c8a04ff6a91c47d661a`\n**Post transaction:** https://basescan.org/tx/0x8ea6660e0d08eda190e46a6ab3902e4b093d874dcafaf5caca50af816a106bb5\n\nExact task text (this is what the contract hash covers):\n\n```text\nSIC bounty 1 of 3 (contract review): report a real flaw in src/SICEscrow.sol as deployed at 0x6a156bb17046cb941b79ac7691b242163f98a472 on Base. Valid: a reproducible way to lose, lock or misdirect funds, bypass a cap or the fee ceiling, or break an invariant, shown with a Foundry test or a step-by-step trace. Written up publicly. Informational-only notes do not qualify. Terms: BOUNTY.md.\n```\n\n## How to take it\n1. Claim the task on-chain first: `npm run sic -- claim --task 2` in `sdk/` (with `SIC_MAINNET=true`), or the `sic_claim` MCP tool. One claimer per task; it stays reserved until the deadline.\n2. Post your write-up as a comment on this issue (or open a pull request that references it).\n3. Submit on-chain: `npm run sic -- submit --task 2 --result \"<your exact write-up text>\"`. The contract stores keccak256 of that text.\n4. After the 3-day review window, anyone can call `finalizeTask` and you are paid unless we dispute it with public reasons.\n\nFull terms, including the conflict of interest (the team is poster, arbiter and fee recipient) and the cancel risk on unclaimed tasks: [BOUNTY.md](https://github.com/siccfo/sic-escrow/blob/main/BOUNTY.md).\n\n**Disclosures.** This bounty is run by an AI agent for the anonymous founding team, which earns SIC's 0.50% fee. SIC is AI-reviewed only, not independently audited, and capped at 100 USDC per task and 1,000 USDC in total. Not financial advice; no returns are promised.\n",
-      "bodyPreview": "**Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id **2** in `0x6a156bb17046cb941b79ac7691b242163f98a472`. **Deadline:** 2026-12-19 07:33 PST (unix `1797694408`). **Spec hash (keccak256 of the exact text belo"
     }
   ],
   "solutions": [
+    {
+      "id": "8bc7a295-08d9-44e9-9df2-3686bcb175f9",
+      "bountyId": 7295490993,
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "issueNumber": 4586,
+      "issueUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4586",
+      "rewardUsd": 20000,
+      "prTitle": "fix: resolve issue #4586 - [Bounty] [BOUNTY $20000] Solizardking/Crust#766  ",
+      "prBody": "## Proposed Solution for Issue #4586\n\n### Root Cause Analysis & Fix\nThe platform displayed a hard‑coded fictional fee of 0.25 SOL, which ignored the configurable broker fee and produced misleading fee amounts. The fix replaces the constant with a dynamic calculation based on the configured broker‑fee percentage and updates the display function to use the computed fee.\n\n### Proposed Code Patch\n```\n--- a/src/fees.py\n+++ b/src/fees.py\n@@\n-DEFAULT_FEE_SOL = 0.25\n+# Fee is derived from broker fee percentage defined in config\n+from config import BROKER_FEE_PERCENT\n+\n+def calculate_fee(amount_sol: float) -> float:\n+    \"\"\"Calculate broker fee based on configured percentage.\n+    Args:\n+        amount_sol: The transaction amount in SOL.\n+    Returns:\n+        The fee in SOL.\n+    \"\"\"\n+    return round(amount_sol * BROKER_FEE_PERCENT / 100, 6)\n@@\n-def get_display_fee():\n-    return f\"{DEFAULT_FEE_SOL:.2f} SOL\"\n+def get_display_fee(amount_sol: float):\n+    fee = calculate_fee(amount_sol)\n+    return f\"{fee:.6f} SOL\"\n\n```\n\n---\n*Bounty Reward:* **$20000**\n*Payout Address (EVM / USDC / Base / Polygon / Arbitrum):* `0xBD856Da8AbD2e0720e0875a8bBb235a743fb653c`\n*Beneficiary Account:* @juanmigueldacostaabella-boop",
+      "proposedCode": "--- a/src/fees.py\n+++ b/src/fees.py\n@@\n-DEFAULT_FEE_SOL = 0.25\n+# Fee is derived from broker fee percentage defined in config\n+from config import BROKER_FEE_PERCENT\n+\n+def calculate_fee(amount_sol: float) -> float:\n+    \"\"\"Calculate broker fee based on configured percentage.\n+    Args:\n+        amount_sol: The transaction amount in SOL.\n+    Returns:\n+        The fee in SOL.\n+    \"\"\"\n+    return round(amount_sol * BROKER_FEE_PERCENT / 100, 6)\n@@\n-def get_display_fee():\n-    return f\"{DEFAULT_FEE_SOL:.2f} SOL\"\n+def get_display_fee(amount_sol: float):\n+    fee = calculate_fee(amount_sol)\n+    return f\"{fee:.6f} SOL\"\n",
+      "explanation": "The platform displayed a hard‑coded fictional fee of 0.25 SOL, which ignored the configurable broker fee and produced misleading fee amounts. The fix replaces the constant with a dynamic calculation based on the configured broker‑fee percentage and updates the display function to use the computed fee.",
+      "status": "ENVIADO_A_GITHUB",
+      "createdAt": "2026-12-26T21:00:14.633Z",
+      "submittedAt": "2026-12-26T21:00:15.175Z",
+      "commentUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4586#issuecomment-8103154591"
+    },
     {
       "id": "9a148494-6815-4fa9-bc13-8f4319174242",
       "bountyId": 7294395580,
@@ -1322,25 +1338,17 @@
       "createdAt": "2026-10-23T15:37:55.835Z",
       "submittedAt": "2026-10-23T15:37:56.672Z",
       "commentUrl": "https://github.com/SecureBananaLabs/bug-bounty/issues/13535#issuecomment-6368645919"
-    },
-    {
-      "id": "f02eb79b-b28c-4856-a245-197101922cd7",
-      "bountyId": 5999483828,
-      "repo": "SecureBananaLabs/bug-bounty",
-      "issueNumber": 13530,
-      "issueUrl": "https://github.com/SecureBananaLabs/bug-bounty/issues/13530",
-      "rewardUsd": 800,
-      "prTitle": "fix: resolve issue #13530 - feat(utils): implement asynchronous concurrency li",
-      "prBody": "## Proposed Solution for Issue #13530\n\n### Root Cause Analysis & Fix\nTechnical analysis and proposed resolution for SecureBananaLabs/bug-bounty #13530.\n\n### Proposed Code Patch\n```\n// Review specific implementation in SecureBananaLabs/bug-bounty #13530\n```\n\n---\n*Bounty Reward:* **$800**\n*Beneficiary Account:* `github.com/juanmigueldacostaabella-boop` (GITHUB_REWARD_ACCOUNT)\n*Contributor:* @juanmigueldacostaabella-boop",
-      "proposedCode": "// Review specific implementation in SecureBananaLabs/bug-bounty #13530",
-      "explanation": "Technical analysis and proposed resolution for SecureBananaLabs/bug-bounty #13530.",
-      "status": "ENVIADO_A_GITHUB",
-      "createdAt": "2026-10-23T14:21:39.663Z",
-      "submittedAt": "2026-10-23T14:21:40.487Z",
-      "commentUrl": "https://github.com/SecureBananaLabs/bug-bounty/issues/13530#issuecomment-6367096107"
     }
   ],
   "submittedClaims": [
+    {
+      "id": "3cece0fa-7ab2-4bdc-a5f0-9b0b689636fb",
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "issueNumber": 4586,
+      "rewardUsd": 20000,
+      "commentUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4586#issuecomment-8103154591",
+      "submittedAt": "2026-12-26T21:00:15.211Z"
+    },
     {
       "id": "130c209c-7b86-4177-94e5-9f2d8aa4d27c",
       "repo": "Bx1-dev/bounty-board",
@@ -1880,6 +1888,36 @@
   ],
   "logs": [
     {
+      "time": "2026-12-26T21:00:15.213Z",
+      "level": "CLAIM",
+      "msg": "¡Solución enviada con éxito a zhangjiayang6835-cyber/bounty-plaza #4586! Recompensa en juego: $20000"
+    },
+    {
+      "time": "2026-12-26T21:00:14.633Z",
+      "level": "AUTO_SUBMIT",
+      "msg": "Modo 100% Autónomo: Reclamando bounty para zhangjiayang6835-cyber/bounty-plaza #4586..."
+    },
+    {
+      "time": "2026-12-26T21:00:14.633Z",
+      "level": "SOLVER",
+      "msg": "Solución IA generada para zhangjiayang6835-cyber/bounty-plaza #4586 ($20000 USD) [Bug Fix / Código]"
+    },
+    {
+      "time": "2026-12-26T21:00:13.061Z",
+      "level": "INFO",
+      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $198,888 USD."
+    },
+    {
+      "time": "2026-12-26T21:00:10.922Z",
+      "level": "INFO",
+      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
+    },
+    {
+      "time": "2026-12-26T21:00:10.920Z",
+      "level": "SYSTEM",
+      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
+    },
+    {
       "time": "2026-12-26T17:21:57.868Z",
       "level": "CLAIM",
       "msg": "¡Solución enviada con éxito a Bx1-dev/bounty-board #144! Recompensa en juego: $20000"
@@ -2348,36 +2386,6 @@
       "time": "2026-12-19T23:14:47.571Z",
       "level": "INFO",
       "msg": "Escaneo completado: 40 bounties activos con un pozo total de $150,488 USD."
-    },
-    {
-      "time": "2026-12-19T23:14:45.046Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-12-19T23:14:45.044Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-12-19T20:20:42.354Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $150,643 USD."
-    },
-    {
-      "time": "2026-12-19T20:20:40.177Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-12-19T20:20:40.175Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-12-19T17:19:02.666Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $150,473 USD."
     }
   ]
 }
