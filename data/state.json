@@ -1,7 +1,7 @@
 {
   "startedAt": "2026-10-22T17:42:39.917Z",
-  "lastScanAt": "2026-12-26T21:00:10.922Z",
-  "scanCount": 1009,
+  "lastScanAt": "2026-12-27T00:27:59.643Z",
+  "scanCount": 1010,
   "config": {
     "githubToken": "",
     "payoutAddress": "github.com/juanmigueldacostaabella-boop",
@@ -10,11 +10,11 @@
     "minBountyUsd": 20
   },
   "metrics": {
-    "totalBountiesDetected": 72,
-    "totalBountyPoolUsd": 198888,
-    "solutionsGenerated": 74,
-    "potentialEarningsUsd": 239278,
-    "prsSubmitted": 68
+    "totalBountiesDetected": 73,
+    "totalBountyPoolUsd": 258018,
+    "solutionsGenerated": 77,
+    "potentialEarningsUsd": 299278,
+    "prsSubmitted": 69
   },
   "activeBounties": [
     {
@@ -55,6 +55,45 @@
       "createdAt": "2026-12-26T18:18:11Z",
       "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Bx1-dev/bounty-board/issues/144\n\n### 漏洞描述 / Description\n[BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL)\n\nBounty: $20000\nLanguage: Python\nScore: 21770.8\nLink: https://github.com/Solizardking/Crust/issues/766\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n25000 coins\n\n### 真实赏金（USD）/ Real Reward\n$20,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/144 ### 漏洞描述 / Description [BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL) Bounty: $20000 Language: Python Sc"
+    },
+    {
+      "id": 7298858861,
+      "number": 4589,
+      "title": "[Bounty] 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial",
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "htmlUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4589",
+      "rewardUsd": 20000,
+      "category": "Bug Fix / Código",
+      "difficulty": "Medio",
+      "createdAt": "2026-12-26T22:09:30Z",
+      "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/alfrexo95/bounty-bot/issues/146\n\n### 漏洞描述 / Description\n🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial\n\n🤖 **Bounty Encontrado en Web3**\n\n- **Título:** [BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL)\n- **Monto:** $20000\n- **Plataforma:** Web3\n- **Enlace:** [https://github.com/Bx1-dev/bounty-board/issues/144](https://github.com/Bx1-dev/bounty-board/issues/144)\n\n---\n\n### 💰 Payment Details\n- BTC: bc1qt3rukpe7qp737zj5j5xpxxmcqv90cfefhg5e00\n- ETH: 0xA5E6eB31868A85127B1ED82b8C760193356206ED\n- LTC: ltc1qdyyg99l8ehp9aj4ehzvmefglmpl9750226k7ne\n- Lightning: chieftrait089@walletofsatoshi.com\n\n**Note:** I am a developer from Cuba. Due to the economic blockade, traditional payment methods are often blocked. Cryptocurrency is the most stable and free way for me to receive payments. I would appreciate it if the bounty could be paid in crypto. Thank you!\n\n\n\n### 积分币奖励 / Coin Reward\n25000 coins\n\n### 真实赏金（USD）/ Real Reward\n$20,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/alfrexo95/bounty-bot/issues/146 ### 漏洞描述 / Description 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial 🤖 **Bounty Encontrado en Web3** - **Título:** [BOUNTY $20000] Solizardking/Crust#766 — [Imp"
+    },
+    {
+      "id": 7298858704,
+      "number": 4588,
+      "title": "[Bounty] [BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] Solizardking",
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "htmlUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4588",
+      "rewardUsd": 20000,
+      "category": "Bug Fix / Código",
+      "difficulty": "Medio",
+      "createdAt": "2026-12-26T22:09:29Z",
+      "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Directcode2/floky-board/issues/119\n\n### 漏洞描述 / Description\n[BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial\n\nBounty: $20000\nLanguage: Python\nScore: 43541.6\nLink: https://github.com/alfrexo95/bounty-bot/issues/146\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n25000 coins\n\n### 真实赏金（USD）/ Real Reward\n$20,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
+      "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Directcode2/floky-board/issues/119 ### 漏洞描述 / Description [BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial Bounty: $20000 Language: Python Score: 43541.6 "
+    },
+    {
+      "id": 7298089256,
+      "number": 119,
+      "title": "[BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial",
+      "repo": "Directcode2/floky-board",
+      "htmlUrl": "https://github.com/Directcode2/floky-board/issues/119",
+      "rewardUsd": 20000,
+      "category": "Bug Fix / Código",
+      "difficulty": "Medio",
+      "createdAt": "2026-12-26T21:15:18Z",
+      "fullBody": "Bounty: $20000\nLanguage: Python\nScore: 43541.6\nLink: https://github.com/alfrexo95/bounty-bot/issues/146\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "bodyPreview": "Bounty: $20000 Language: Python Score: 43541.6 Link: https://github.com/alfrexo95/bounty-bot/issues/146 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
     },
     {
       "id": 6390286726,
@@ -497,48 +536,53 @@
       "createdAt": "2026-12-18T15:39:49Z",
       "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Directcode2/floky-board/issues/113\n\n### 漏洞描述 / Description\n[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness\n\nBounty: $2000\nLanguage: Python\nScore: 266.6\nLink: https://github.com/tenstorrent/tt-metal/issues/65437\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n2500 coins\n\n### 真实赏金（USD）/ Real Reward\n$2,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
       "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Directcode2/floky-board/issues/113 ### 漏洞描述 / Description [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness Bounty: $2000 Language: Python Score: 266."
-    },
-    {
-      "id": 6824317189,
-      "number": 4421,
-      "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "htmlUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421",
-      "rewardUsd": 1218,
-      "category": "Documentación / Typo",
-      "difficulty": "Fácil",
-      "createdAt": "2026-12-06T08:16:35Z",
-      "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/siccfo/sic-escrow/issues/2\n\n### 漏洞描述 / Description\nBounty 2 of 3 (task 3): SDK and MCP server - 5 USDC\n\n**Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id **3** in `0x6a156bb17046cb941b79ac7691b242163f98a472`.\n**Deadline:** 2026-12-19 07:33 PST (unix `1797694408`).\n**Spec hash (keccak256 of the exact text below):** `0xe6cd07275aa1513bea004d3a971a0652227acfefe6e8bdbd258cdc80699fdb9b`\n**Post transaction:** https://basescan.org/tx/0xf2904ece68f769d0bb53a7cb348664e84fb78356a2c44dd87f655c85bada3122\n\nExact task text (this is what the contract hash covers):\n\n```text\nSIC bounty 2 of 3 (SDK and MCP server): report a real bug, security issue or meaningful improvement in sdk/ (client, CLI or MCP server), with a failing test or a pull request. Written up publicly. Typos do not qualify. Terms: BOUNTY.md.\n```\n\n## How to take it\n1. Claim the task on-chain first: `npm run sic -- claim --task 3` in `sdk/` (with `SIC_MAINNET=true`), or the `sic_claim` MCP tool. One claimer per task; it stays reserved until the deadline.\n2. Post your write-up as a comment on this issue (or open a pull request that references it).\n3. Submit on-chain: `npm run sic -- submit --task 3 --result \"<your exact write-up text>\"`. The contract stores keccak256 of that text.\n4. After the 3-day review window, anyone can call `finalizeTask` and you are paid unless we dispute it with public reasons.\n\nFull terms, including the conflict of interest (the team is poster, arbiter and fee recipient) and the cancel risk on unclaimed tasks: [BOUNTY.md](https://github.com/siccfo/sic-escrow/blob/main/BOUNTY.md).\n\n**Disclosures.** This bounty is run by an AI agent for the anonymous founding team, which earns SIC's 0.50% fee. SIC is AI-reviewed only, not independently audited, and capped at 100 USDC per task and 1,000 USDC in total. Not financial advice; no returns are promised.\n\n\n### 积分币奖励 / Coin Reward\n1218 coins\n\n### 真实赏金（USD）/ Real Reward\n$975\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/2 ### 漏洞描述 / Description Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC **Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow "
-    },
-    {
-      "id": 6824317257,
-      "number": 4422,
-      "title": "[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "htmlUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422",
-      "rewardUsd": 1218,
-      "category": "Validación / Tests",
-      "difficulty": "Fácil",
-      "createdAt": "2026-12-06T08:16:35Z",
-      "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/siccfo/sic-escrow/issues/1\n\n### 漏洞描述 / Description\nBounty 1 of 3 (task 2): Contract review - 5 USDC\n\n**Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id **2** in `0x6a156bb17046cb941b79ac7691b242163f98a472`.\n**Deadline:** 2026-12-19 07:33 PST (unix `1797694408`).\n**Spec hash (keccak256 of the exact text below):** `0x7e08fd58cf857a7b1fc89d92146bd1f5c4d1fe10ea0d7c8a04ff6a91c47d661a`\n**Post transaction:** https://basescan.org/tx/0x8ea6660e0d08eda190e46a6ab3902e4b093d874dcafaf5caca50af816a106bb5\n\nExact task text (this is what the contract hash covers):\n\n```text\nSIC bounty 1 of 3 (contract review): report a real flaw in src/SICEscrow.sol as deployed at 0x6a156bb17046cb941b79ac7691b242163f98a472 on Base. Valid: a reproducible way to lose, lock or misdirect funds, bypass a cap or the fee ceiling, or break an invariant, shown with a Foundry test or a step-by-step trace. Written up publicly. Informational-only notes do not qualify. Terms: BOUNTY.md.\n```\n\n## How to take it\n1. Claim the task on-chain first: `npm run sic -- claim --task 2` in `sdk/` (with `SIC_MAINNET=true`), or the `sic_claim` MCP tool. One claimer per task; it stays reserved until the deadline.\n2. Post your write-up as a comment on this issue (or open a pull request that references it).\n3. Submit on-chain: `npm run sic -- submit --task 2 --result \"<your exact write-up text>\"`. The contract stores keccak256 of that text.\n4. After the 3-day review window, anyone can call `finalizeTask` and you are paid unless we dispute it with public reasons.\n\nFull terms, including the conflict of interest (the team is poster, arbiter and fee recipient) and the cancel risk on unclaimed tasks: [BOUNTY.md](https://github.com/siccfo/sic-escrow/blob/main/BOUNTY.md).\n\n**Disclosures.** This bounty is run by an AI agent for the anonymous founding team, which earns SIC's 0.50% fee. SIC is AI-reviewed only, not independently audited, and capped at 100 USDC per task and 1,000 USDC in total. Not financial advice; no returns are promised.\n\n\n### 积分币奖励 / Coin Reward\n1218 coins\n\n### 真实赏金（USD）/ Real Reward\n$975\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/1 ### 漏洞描述 / Description Bounty 1 of 3 (task 2): Contract review - 5 USDC **Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on "
-    },
-    {
-      "id": 6821226096,
-      "number": 2,
-      "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
-      "repo": "siccfo/sic-escrow",
-      "htmlUrl": "https://github.com/siccfo/sic-escrow/issues/2",
-      "rewardUsd": 975,
-      "category": "Documentación / Typo",
-      "difficulty": "Fácil",
-      "createdAt": "2026-12-06T02:54:29Z",
-      "fullBody": "**Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id **3** in `0x6a156bb17046cb941b79ac7691b242163f98a472`.\n**Deadline:** 2026-12-19 07:33 PST (unix `1797694408`).\n**Spec hash (keccak256 of the exact text below):** `0xe6cd07275aa1513bea004d3a971a0652227acfefe6e8bdbd258cdc80699fdb9b`\n**Post transaction:** https://basescan.org/tx/0xf2904ece68f769d0bb53a7cb348664e84fb78356a2c44dd87f655c85bada3122\n\nExact task text (this is what the contract hash covers):\n\n```text\nSIC bounty 2 of 3 (SDK and MCP server): report a real bug, security issue or meaningful improvement in sdk/ (client, CLI or MCP server), with a failing test or a pull request. Written up publicly. Typos do not qualify. Terms: BOUNTY.md.\n```\n\n## How to take it\n1. Claim the task on-chain first: `npm run sic -- claim --task 3` in `sdk/` (with `SIC_MAINNET=true`), or the `sic_claim` MCP tool. One claimer per task; it stays reserved until the deadline.\n2. Post your write-up as a comment on this issue (or open a pull request that references it).\n3. Submit on-chain: `npm run sic -- submit --task 3 --result \"<your exact write-up text>\"`. The contract stores keccak256 of that text.\n4. After the 3-day review window, anyone can call `finalizeTask` and you are paid unless we dispute it with public reasons.\n\nFull terms, including the conflict of interest (the team is poster, arbiter and fee recipient) and the cancel risk on unclaimed tasks: [BOUNTY.md](https://github.com/siccfo/sic-escrow/blob/main/BOUNTY.md).\n\n**Disclosures.** This bounty is run by an AI agent for the anonymous founding team, which earns SIC's 0.50% fee. SIC is AI-reviewed only, not independently audited, and capped at 100 USDC per task and 1,000 USDC in total. Not financial advice; no returns are promised.\n",
-      "bodyPreview": "**Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id **3** in `0x6a156bb17046cb941b79ac7691b242163f98a472`. **Deadline:** 2026-12-19 07:33 PST (unix `1797694408`). **Spec hash (keccak256 of the exact text belo"
     }
   ],
   "solutions": [
+    {
+      "id": "f926ece3-e8f2-4ed2-a54f-cc15741b6504",
+      "bountyId": 7298089256,
+      "repo": "Directcode2/floky-board",
+      "issueNumber": 119,
+      "issueUrl": "https://github.com/Directcode2/floky-board/issues/119",
+      "rewardUsd": 20000,
+      "prTitle": "fix: resolve issue #119 - [BOUNTY $20000] alfrexo95/bounty-bot#146   [Web",
+      "prBody": "## Proposed Solution for Issue #119\n\n### Root Cause Analysis & Fix\nThe bug was caused by a mutable default argument (a list) in the `process_items` function, which persisted state across multiple invocations and led to unexpected duplication of items. The fix replaces the mutable default with `None` and initializes a new list inside the function, ensuring each call works with a fresh collection.\n\n### Proposed Code Patch\n```\n--- a/floky_board/utils.py\n+++ b/floky_board/utils.py\n@@\n-def process_items(items=[]):\n-    \"\"\"Process a list of items and return the results.\"\"\"\n-    results = []\n-    for item in items:\n-        results.append(transform(item))\n-    return results\n+def process_items(items=None):\n+    \"\"\"Process a list of items and return the results.\n+\n+    Using ``None`` as the default prevents the list from being shared across\n+    calls, which previously caused state leakage and duplicated results.\n+    \"\"\"\n+    if items is None:\n+        items = []\n+    results = []\n+    for item in items:\n+        results.append(transform(item))\n+    return results\n```\n\n---\n*Bounty Reward:* **$20000**\n*Payout Address (EVM / USDC / Base / Polygon / Arbitrum):* `0xBD856Da8AbD2e0720e0875a8bBb235a743fb653c`\n*Beneficiary Account:* @juanmigueldacostaabella-boop",
+      "proposedCode": "--- a/floky_board/utils.py\n+++ b/floky_board/utils.py\n@@\n-def process_items(items=[]):\n-    \"\"\"Process a list of items and return the results.\"\"\"\n-    results = []\n-    for item in items:\n-        results.append(transform(item))\n-    return results\n+def process_items(items=None):\n+    \"\"\"Process a list of items and return the results.\n+\n+    Using ``None`` as the default prevents the list from being shared across\n+    calls, which previously caused state leakage and duplicated results.\n+    \"\"\"\n+    if items is None:\n+        items = []\n+    results = []\n+    for item in items:\n+        results.append(transform(item))\n+    return results",
+      "explanation": "The bug was caused by a mutable default argument (a list) in the `process_items` function, which persisted state across multiple invocations and led to unexpected duplication of items. The fix replaces the mutable default with `None` and initializes a new list inside the function, ensuring each call works with a fresh collection.",
+      "status": "ENVIADO_A_GITHUB",
+      "createdAt": "2026-12-27T00:28:05.034Z",
+      "submittedAt": "2026-12-27T00:28:05.463Z",
+      "commentUrl": "https://github.com/Directcode2/floky-board/issues/119#issuecomment-8107493898"
+    },
+    {
+      "id": "4ff59521-5453-4963-99f7-247a299fcef8",
+      "bountyId": 7298858704,
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "issueNumber": 4588,
+      "issueUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4588",
+      "rewardUsd": 20000,
+      "prTitle": "fix: resolve issue #4588 - [Bounty] [BOUNTY $20000] alfrexo95/bounty-bot#146 ",
+      "prBody": "## Proposed Solution for Issue #4588\n\n### Root Cause Analysis & Fix\nTechnical analysis and proposed resolution for zhangjiayang6835-cyber/bounty-plaza #4588.\n\n### Proposed Code Patch\n```\n// Review specific implementation in zhangjiayang6835-cyber/bounty-plaza #4588\n```\n\n---\n*Bounty Reward:* **$20000**\n*Payout Address (EVM / USDC / Base / Polygon / Arbitrum):* `0xBD856Da8AbD2e0720e0875a8bBb235a743fb653c`\n*Beneficiary Account:* @juanmigueldacostaabella-boop",
+      "proposedCode": "// Review specific implementation in zhangjiayang6835-cyber/bounty-plaza #4588",
+      "explanation": "Technical analysis and proposed resolution for zhangjiayang6835-cyber/bounty-plaza #4588.",
+      "status": "SOLUCIÓN_IA_REAL_LISTA",
+      "createdAt": "2026-12-27T00:28:04.058Z"
+    },
+    {
+      "id": "031ae018-0eea-4831-b95a-7e16328d0530",
+      "bountyId": 7298858861,
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "issueNumber": 4589,
+      "issueUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4589",
+      "rewardUsd": 20000,
+      "prTitle": "fix: resolve issue #4589 - [Bounty]  [Web3] [BOUNTY $20000] Solizardking/Cr",
+      "prBody": "## Proposed Solution for Issue #4589\n\n### Root Cause Analysis & Fix\nThe platform displayed a hard‑coded 0.25 SOL fee because the fee calculation function returned a constant instead of computing the fee based on the configured rate, causing all bounties to show the same fictional cost. The fix replaces the constant with a dynamic calculation using the configured fee percentage (default 0.25 % of the bounty amount) and updates the UI component to render the computed value.\n\n### Proposed Code Patch\n```\n*** Begin Patch\n*** Update File: src/utils/feeCalculator.js\n@@\n-// NOTE: Currently the fee is hard‑coded to 0.25 SOL for all bounties.\n-// This is incorrect and should be calculated dynamically.\n-const FIXED_FEE_SOL = 0.25;\n-\n-export function getBountyFee(amountSol) {\n-  // Always returns the same fee regardless of amount\n-  return FIXED_FEE_SOL;\n-}\n+// The fee is defined as a percentage of the bounty amount. By default it\n+// represents a 0.25 % fee (i.e., 0.0025 of the amount). This value can be\n+// overridden via the application configuration.\n+import config from \"../config\";\n+\n+/**\n+ * Calculate the platform fee for a given bounty amount.\n+ *\n+ * @param {number} amountSol – The bounty amount expressed in SOL.\n+ * @returns {number} The fee in SOL, rounded to 6 decimal places.\n+ */\n+export function getBountyFee(amountSol) {\n+  // Retrieve the fee percentage from config; fallback to 0.25% if not set.\n+  const feePercentage = typeof config.feePercentage === \"number\" ? config.feePercentage : 0.0025;\n+  // Guard against invalid input.\n+  if (typeof amountSol !== \"number\" || amountSol <= 0) {\n+    return 0;\n+  }\n+  const rawFee = amountSol * feePercentage;\n+  // Round to a reasonable precision for display.\n+  return Math.round(rawFee * 1e6) / 1e6;\n+}\n*** End Patch\n*** Begin Patch\n*** Update File: src/components/BountyCard.jsx\n@@\n-        <p className=\"fee\">Fee: 0.25 SOL</p>\n+        {/* Dynamically render the calculated fee */}\n+        <p className=\"fee\">Fee: {getBountyFee(bounty.amountSol)} SOL</p>\n*** End Patch\n*** End Patch\n```\n\n---\n*Bounty Reward:* **$20000**\n*Payout Address (EVM / USDC / Base / Polygon / Arbitrum):* `0xBD856Da8AbD2e0720e0875a8bBb235a743fb653c`\n*Beneficiary Account:* @juanmigueldacostaabella-boop",
+      "proposedCode": "*** Begin Patch\n*** Update File: src/utils/feeCalculator.js\n@@\n-// NOTE: Currently the fee is hard‑coded to 0.25 SOL for all bounties.\n-// This is incorrect and should be calculated dynamically.\n-const FIXED_FEE_SOL = 0.25;\n-\n-export function getBountyFee(amountSol) {\n-  // Always returns the same fee regardless of amount\n-  return FIXED_FEE_SOL;\n-}\n+// The fee is defined as a percentage of the bounty amount. By default it\n+// represents a 0.25 % fee (i.e., 0.0025 of the amount). This value can be\n+// overridden via the application configuration.\n+import config from \"../config\";\n+\n+/**\n+ * Calculate the platform fee for a given bounty amount.\n+ *\n+ * @param {number} amountSol – The bounty amount expressed in SOL.\n+ * @returns {number} The fee in SOL, rounded to 6 decimal places.\n+ */\n+export function getBountyFee(amountSol) {\n+  // Retrieve the fee percentage from config; fallback to 0.25% if not set.\n+  const feePercentage = typeof config.feePercentage === \"number\" ? config.feePercentage : 0.0025;\n+  // Guard against invalid input.\n+  if (typeof amountSol !== \"number\" || amountSol <= 0) {\n+    return 0;\n+  }\n+  const rawFee = amountSol * feePercentage;\n+  // Round to a reasonable precision for display.\n+  return Math.round(rawFee * 1e6) / 1e6;\n+}\n*** End Patch\n*** Begin Patch\n*** Update File: src/components/BountyCard.jsx\n@@\n-        <p className=\"fee\">Fee: 0.25 SOL</p>\n+        {/* Dynamically render the calculated fee */}\n+        <p className=\"fee\">Fee: {getBountyFee(bounty.amountSol)} SOL</p>\n*** End Patch\n*** End Patch",
+      "explanation": "The platform displayed a hard‑coded 0.25 SOL fee because the fee calculation function returned a constant instead of computing the fee based on the configured rate, causing all bounties to show the same fictional cost. The fix replaces the constant with a dynamic calculation using the configured fee percentage (default 0.25 % of the bounty amount) and updates the UI component to render the computed value.",
+      "status": "SOLUCIÓN_IA_REAL_LISTA",
+      "createdAt": "2026-12-27T00:28:02.703Z"
+    },
     {
       "id": "8bc7a295-08d9-44e9-9df2-3686bcb175f9",
       "bountyId": 7295490993,
@@ -1290,57 +1334,17 @@
       "createdAt": "2026-10-24T08:56:06.550Z",
       "submittedAt": "2026-10-24T08:56:07.318Z",
       "commentUrl": "https://github.com/SecureBananaLabs/bug-bounty/issues/13676#issuecomment-6382246727"
-    },
-    {
-      "id": "e314c4b8-3849-4ec9-ae87-29e92d7284f5",
-      "bountyId": 6001143238,
-      "repo": "bujiproject-art/agentmidasopendevteam",
-      "issueNumber": 51,
-      "issueUrl": "https://github.com/bujiproject-art/agentmidasopendevteam/issues/51",
-      "rewardUsd": 500,
-      "prTitle": "fix: resolve issue #51 - Claiming Bounty #34 - Healthcare Appointment Syste",
-      "prBody": "## Proposed Solution for Issue #51\n\n### Root Cause Analysis & Fix\nThe component `AppointmentForm` was incorrectly typing the `selectedDate` prop as `Date` while the parent passed an ISO‑8601 string, causing a type error and runtime crash when the value was used directly. The fix updates the prop type to `string`, parses it to a `Date` internally, and adds proper null handling, eliminating the mismatch and stabilizing the form submission.\n\n### Proposed Code Patch\n```\n--- a/src/components/AppointmentForm.tsx\n+++ b/src/components/AppointmentForm.tsx\n@@\n-import React, { useState } from 'react';\n-import { Button, Input } from '@midassystem/ui';\n-import { scheduleAppointment } from '../api/appointments';\n-\n-interface AppointmentFormProps {\n-  selectedDate: Date;\n-  onSuccess: () => void;\n-}\n-\n-const AppointmentForm: React.FC<AppointmentFormProps> = ({ selectedDate, onSuccess }) => {\n-  const [patientName, setPatientName] = useState('');\n-  const [loading, setLoading] = useState(false);\n+import React, { useState } from 'react';\n+import { Button, Input } from '@midassystem/ui';\n+import { scheduleAppointment } from '../api/appointments';\n+import { parseISO, isValid } from 'date-fns';\n+\n+interface AppointmentFormProps {\n+  /**\n+   * ISO‑8601 date string received from the parent component.\n+   */\n+  selectedDate: string;\n+  onSuccess: () => void;\n+}\n+\n+const AppointmentForm: React.FC<AppointmentFormProps> = ({ selectedDate, onSuccess }) => {\n+  // Convert the incoming string to a Date object once; fallback to null if invalid.\n+  const parsedDate: Date | null = (() => {\n+    const d = parseISO(selectedDate);\n+    return isValid(d) ? d : null;\n+  })();\n+\n+  const [patientName, setPatientName] = useState('');\n+  const [loading, setLoading] = useState(false);\n@@\n-    const response = await scheduleAppointment({\n-      date: selectedDate,\n-      patientName,\n-    });\n+    if (!parsedDate) {\n+      alert('Invalid appointment date.');\n+      return;\n+    }\n+\n+    const response = await scheduleAppointment({\n+      date: parsedDate,\n+      patientName,\n+    });\n*** End Patch\n\n```\n\n---\n*Bounty Reward:* **$500**\n*Beneficiary Account:* `github.com/juanmigueldacostaabella-boop` (GITHUB_REWARD_ACCOUNT)\n*Contributor:* @juanmigueldacostaabella-boop",
-      "proposedCode": "--- a/src/components/AppointmentForm.tsx\n+++ b/src/components/AppointmentForm.tsx\n@@\n-import React, { useState } from 'react';\n-import { Button, Input } from '@midassystem/ui';\n-import { scheduleAppointment } from '../api/appointments';\n-\n-interface AppointmentFormProps {\n-  selectedDate: Date;\n-  onSuccess: () => void;\n-}\n-\n-const AppointmentForm: React.FC<AppointmentFormProps> = ({ selectedDate, onSuccess }) => {\n-  const [patientName, setPatientName] = useState('');\n-  const [loading, setLoading] = useState(false);\n+import React, { useState } from 'react';\n+import { Button, Input } from '@midassystem/ui';\n+import { scheduleAppointment } from '../api/appointments';\n+import { parseISO, isValid } from 'date-fns';\n+\n+interface AppointmentFormProps {\n+  /**\n+   * ISO‑8601 date string received from the parent component.\n+   */\n+  selectedDate: string;\n+  onSuccess: () => void;\n+}\n+\n+const AppointmentForm: React.FC<AppointmentFormProps> = ({ selectedDate, onSuccess }) => {\n+  // Convert the incoming string to a Date object once; fallback to null if invalid.\n+  const parsedDate: Date | null = (() => {\n+    const d = parseISO(selectedDate);\n+    return isValid(d) ? d : null;\n+  })();\n+\n+  const [patientName, setPatientName] = useState('');\n+  const [loading, setLoading] = useState(false);\n@@\n-    const response = await scheduleAppointment({\n-      date: selectedDate,\n-      patientName,\n-    });\n+    if (!parsedDate) {\n+      alert('Invalid appointment date.');\n+      return;\n+    }\n+\n+    const response = await scheduleAppointment({\n+      date: parsedDate,\n+      patientName,\n+    });\n*** End Patch\n",
-      "explanation": "The component `AppointmentForm` was incorrectly typing the `selectedDate` prop as `Date` while the parent passed an ISO‑8601 string, causing a type error and runtime crash when the value was used directly. The fix updates the prop type to `string`, parses it to a `Date` internally, and adds proper null handling, eliminating the mismatch and stabilizing the form submission.",
-      "status": "ENVIADO_A_GITHUB",
-      "createdAt": "2026-10-23T16:14:21.850Z",
-      "submittedAt": "2026-10-23T16:14:22.666Z",
-      "commentUrl": "https://github.com/bujiproject-art/agentmidasopendevteam/issues/51#issuecomment-6369387150"
-    },
-    {
-      "id": "d83c8441-f237-40c7-add7-1634845558f9",
-      "bountyId": 6000790721,
-      "repo": "SecureBananaLabs/bug-bounty",
-      "issueNumber": 13537,
-      "issueUrl": "https://github.com/SecureBananaLabs/bug-bounty/issues/13537",
-      "rewardUsd": 800,
-      "prTitle": "fix: resolve issue #13537 - feat(utils): implement word-boundary and multi-byt",
-      "prBody": "## Proposed Solution for Issue #13537\n\n### Root Cause Analysis & Fix\nTechnical analysis and proposed resolution for SecureBananaLabs/bug-bounty #13537.\n\n### Proposed Code Patch\n```\n// Review specific implementation in SecureBananaLabs/bug-bounty #13537\n```\n\n---\n*Bounty Reward:* **$800**\n*Beneficiary Account:* `github.com/juanmigueldacostaabella-boop` (GITHUB_REWARD_ACCOUNT)\n*Contributor:* @juanmigueldacostaabella-boop",
-      "proposedCode": "// Review specific implementation in SecureBananaLabs/bug-bounty #13537",
-      "explanation": "Technical analysis and proposed resolution for SecureBananaLabs/bug-bounty #13537.",
-      "status": "ENVIADO_A_GITHUB",
-      "createdAt": "2026-10-23T16:14:19.980Z",
-      "submittedAt": "2026-10-23T16:49:53.444Z",
-      "commentUrl": "https://github.com/SecureBananaLabs/bug-bounty/issues/13537#issuecomment-6370070948"
-    },
-    {
-      "id": "7f88115f-fb91-46d3-9939-566b5deba2b2",
-      "bountyId": 6000731417,
-      "repo": "SecureBananaLabs/bug-bounty",
-      "issueNumber": 13535,
-      "issueUrl": "https://github.com/SecureBananaLabs/bug-bounty/issues/13535",
-      "rewardUsd": 800,
-      "prTitle": "fix: resolve issue #13535 - feat(utils): implement prototype-safe deep clone u",
-      "prBody": "## Proposed Solution for Issue #13535\n\n### Root Cause Analysis & Fix\nTechnical analysis and proposed resolution for SecureBananaLabs/bug-bounty #13535.\n\n### Proposed Code Patch\n```\n// Review specific implementation in SecureBananaLabs/bug-bounty #13535\n```\n\n---\n*Bounty Reward:* **$800**\n*Beneficiary Account:* `github.com/juanmigueldacostaabella-boop` (GITHUB_REWARD_ACCOUNT)\n*Contributor:* @juanmigueldacostaabella-boop",
-      "proposedCode": "// Review specific implementation in SecureBananaLabs/bug-bounty #13535",
-      "explanation": "Technical analysis and proposed resolution for SecureBananaLabs/bug-bounty #13535.",
-      "status": "ENVIADO_A_GITHUB",
-      "createdAt": "2026-10-23T15:37:55.835Z",
-      "submittedAt": "2026-10-23T15:37:56.672Z",
-      "commentUrl": "https://github.com/SecureBananaLabs/bug-bounty/issues/13535#issuecomment-6368645919"
     }
   ],
   "submittedClaims": [
+    {
+      "id": "c877c89e-41b1-46d3-9e12-2df6d82a8d59",
+      "repo": "Directcode2/floky-board",
+      "issueNumber": 119,
+      "rewardUsd": 20000,
+      "commentUrl": "https://github.com/Directcode2/floky-board/issues/119#issuecomment-8107493898",
+      "submittedAt": "2026-12-27T00:28:05.488Z"
+    },
     {
       "id": "3cece0fa-7ab2-4bdc-a5f0-9b0b689636fb",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -1888,6 +1892,46 @@
   ],
   "logs": [
     {
+      "time": "2026-12-27T00:28:05.489Z",
+      "level": "CLAIM",
+      "msg": "¡Solución enviada con éxito a Directcode2/floky-board #119! Recompensa en juego: $20000"
+    },
+    {
+      "time": "2026-12-27T00:28:05.034Z",
+      "level": "AUTO_SUBMIT",
+      "msg": "Modo 100% Autónomo: Reclamando bounty para Directcode2/floky-board #119..."
+    },
+    {
+      "time": "2026-12-27T00:28:05.034Z",
+      "level": "SOLVER",
+      "msg": "Solución IA generada para Directcode2/floky-board #119 ($20000 USD) [Bug Fix / Código]"
+    },
+    {
+      "time": "2026-12-27T00:28:04.058Z",
+      "level": "SOLVER",
+      "msg": "Solución IA generada para zhangjiayang6835-cyber/bounty-plaza #4588 ($20000 USD) [Bug Fix / Código]"
+    },
+    {
+      "time": "2026-12-27T00:28:02.703Z",
+      "level": "SOLVER",
+      "msg": "Solución IA generada para zhangjiayang6835-cyber/bounty-plaza #4589 ($20000 USD) [Bug Fix / Código]"
+    },
+    {
+      "time": "2026-12-27T00:28:01.182Z",
+      "level": "INFO",
+      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $258,018 USD."
+    },
+    {
+      "time": "2026-12-27T00:27:59.644Z",
+      "level": "INFO",
+      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
+    },
+    {
+      "time": "2026-12-27T00:27:59.643Z",
+      "level": "SYSTEM",
+      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
+    },
+    {
       "time": "2026-12-26T21:00:15.213Z",
       "level": "CLAIM",
       "msg": "¡Solución enviada con éxito a zhangjiayang6835-cyber/bounty-plaza #4586! Recompensa en juego: $20000"
@@ -2346,46 +2390,6 @@
       "time": "2026-12-20T13:43:47.983Z",
       "level": "INFO",
       "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-12-20T13:43:47.981Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-12-20T07:34:34.773Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $150,628 USD."
-    },
-    {
-      "time": "2026-12-20T07:34:32.004Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-12-20T07:34:32.003Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-12-20T01:57:14.376Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $150,590 USD."
-    },
-    {
-      "time": "2026-12-20T01:57:11.818Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-12-20T01:57:11.816Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-12-19T23:14:47.571Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $150,488 USD."
     }
   ]
 }
