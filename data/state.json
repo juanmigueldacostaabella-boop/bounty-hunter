@@ -1,7 +1,7 @@
 {
   "startedAt": "2026-10-22T17:42:39.917Z",
-  "lastScanAt": "2026-12-27T06:17:20.499Z",
-  "scanCount": 1011,
+  "lastScanAt": "2026-12-27T13:33:02.643Z",
+  "scanCount": 1012,
   "config": {
     "githubToken": "",
     "payoutAddress": "github.com/juanmigueldacostaabella-boop",
@@ -10,11 +10,11 @@
     "minBountyUsd": 20
   },
   "metrics": {
-    "totalBountiesDetected": 72,
-    "totalBountyPoolUsd": 257259,
+    "totalBountiesDetected": 74,
+    "totalBountyPoolUsd": 254756,
     "solutionsGenerated": 77,
     "potentialEarningsUsd": 299278,
-    "prsSubmitted": 70
+    "prsSubmitted": 71
   },
   "activeBounties": [
     {
@@ -582,8 +582,10 @@
       "prBody": "## Proposed Solution for Issue #4589\n\n### Root Cause Analysis & Fix\nThe platform displayed a hard‑coded 0.25 SOL fee because the fee calculation function returned a constant instead of computing the fee based on the configured rate, causing all bounties to show the same fictional cost. The fix replaces the constant with a dynamic calculation using the configured fee percentage (default 0.25 % of the bounty amount) and updates the UI component to render the computed value.\n\n### Proposed Code Patch\n```\n*** Begin Patch\n*** Update File: src/utils/feeCalculator.js\n@@\n-// NOTE: Currently the fee is hard‑coded to 0.25 SOL for all bounties.\n-// This is incorrect and should be calculated dynamically.\n-const FIXED_FEE_SOL = 0.25;\n-\n-export function getBountyFee(amountSol) {\n-  // Always returns the same fee regardless of amount\n-  return FIXED_FEE_SOL;\n-}\n+// The fee is defined as a percentage of the bounty amount. By default it\n+// represents a 0.25 % fee (i.e., 0.0025 of the amount). This value can be\n+// overridden via the application configuration.\n+import config from \"../config\";\n+\n+/**\n+ * Calculate the platform fee for a given bounty amount.\n+ *\n+ * @param {number} amountSol – The bounty amount expressed in SOL.\n+ * @returns {number} The fee in SOL, rounded to 6 decimal places.\n+ */\n+export function getBountyFee(amountSol) {\n+  // Retrieve the fee percentage from config; fallback to 0.25% if not set.\n+  const feePercentage = typeof config.feePercentage === \"number\" ? config.feePercentage : 0.0025;\n+  // Guard against invalid input.\n+  if (typeof amountSol !== \"number\" || amountSol <= 0) {\n+    return 0;\n+  }\n+  const rawFee = amountSol * feePercentage;\n+  // Round to a reasonable precision for display.\n+  return Math.round(rawFee * 1e6) / 1e6;\n+}\n*** End Patch\n*** Begin Patch\n*** Update File: src/components/BountyCard.jsx\n@@\n-        <p className=\"fee\">Fee: 0.25 SOL</p>\n+        {/* Dynamically render the calculated fee */}\n+        <p className=\"fee\">Fee: {getBountyFee(bounty.amountSol)} SOL</p>\n*** End Patch\n*** End Patch\n```\n\n---\n*Bounty Reward:* **$20000**\n*Payout Address (EVM / USDC / Base / Polygon / Arbitrum):* `0xBD856Da8AbD2e0720e0875a8bBb235a743fb653c`\n*Beneficiary Account:* @juanmigueldacostaabella-boop",
       "proposedCode": "*** Begin Patch\n*** Update File: src/utils/feeCalculator.js\n@@\n-// NOTE: Currently the fee is hard‑coded to 0.25 SOL for all bounties.\n-// This is incorrect and should be calculated dynamically.\n-const FIXED_FEE_SOL = 0.25;\n-\n-export function getBountyFee(amountSol) {\n-  // Always returns the same fee regardless of amount\n-  return FIXED_FEE_SOL;\n-}\n+// The fee is defined as a percentage of the bounty amount. By default it\n+// represents a 0.25 % fee (i.e., 0.0025 of the amount). This value can be\n+// overridden via the application configuration.\n+import config from \"../config\";\n+\n+/**\n+ * Calculate the platform fee for a given bounty amount.\n+ *\n+ * @param {number} amountSol – The bounty amount expressed in SOL.\n+ * @returns {number} The fee in SOL, rounded to 6 decimal places.\n+ */\n+export function getBountyFee(amountSol) {\n+  // Retrieve the fee percentage from config; fallback to 0.25% if not set.\n+  const feePercentage = typeof config.feePercentage === \"number\" ? config.feePercentage : 0.0025;\n+  // Guard against invalid input.\n+  if (typeof amountSol !== \"number\" || amountSol <= 0) {\n+    return 0;\n+  }\n+  const rawFee = amountSol * feePercentage;\n+  // Round to a reasonable precision for display.\n+  return Math.round(rawFee * 1e6) / 1e6;\n+}\n*** End Patch\n*** Begin Patch\n*** Update File: src/components/BountyCard.jsx\n@@\n-        <p className=\"fee\">Fee: 0.25 SOL</p>\n+        {/* Dynamically render the calculated fee */}\n+        <p className=\"fee\">Fee: {getBountyFee(bounty.amountSol)} SOL</p>\n*** End Patch\n*** End Patch",
       "explanation": "The platform displayed a hard‑coded 0.25 SOL fee because the fee calculation function returned a constant instead of computing the fee based on the configured rate, causing all bounties to show the same fictional cost. The fix replaces the constant with a dynamic calculation using the configured fee percentage (default 0.25 % of the bounty amount) and updates the UI component to render the computed value.",
-      "status": "SOLUCIÓN_IA_REAL_LISTA",
-      "createdAt": "2026-12-27T00:28:02.703Z"
+      "status": "ENVIADO_A_GITHUB",
+      "createdAt": "2026-12-27T00:28:02.703Z",
+      "submittedAt": "2026-12-27T13:33:05.477Z",
+      "commentUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4589#issuecomment-8121534020"
     },
     {
       "id": "8bc7a295-08d9-44e9-9df2-3686bcb175f9",
@@ -1340,6 +1342,14 @@
   ],
   "submittedClaims": [
     {
+      "id": "4d725080-3266-45bf-bf25-edab4b50dfe0",
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "issueNumber": 4589,
+      "rewardUsd": 20000,
+      "commentUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4589#issuecomment-8121534020",
+      "submittedAt": "2026-12-27T13:33:05.529Z"
+    },
+    {
       "id": "59e9dbbe-dc94-4859-bdfe-ec1b2445197d",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
       "issueNumber": 4588,
@@ -1902,6 +1912,31 @@
   ],
   "logs": [
     {
+      "time": "2026-12-27T13:33:05.530Z",
+      "level": "CLAIM",
+      "msg": "¡Solución enviada con éxito a zhangjiayang6835-cyber/bounty-plaza #4589! Recompensa en juego: $20000"
+    },
+    {
+      "time": "2026-12-27T13:33:04.979Z",
+      "level": "AUTO_SUBMIT",
+      "msg": "Modo 100% Autónomo: Reclamando bounty para zhangjiayang6835-cyber/bounty-plaza #4589..."
+    },
+    {
+      "time": "2026-12-27T13:33:04.979Z",
+      "level": "INFO",
+      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $254,756 USD."
+    },
+    {
+      "time": "2026-12-27T13:33:02.644Z",
+      "level": "INFO",
+      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
+    },
+    {
+      "time": "2026-12-27T13:33:02.642Z",
+      "level": "SYSTEM",
+      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
+    },
+    {
       "time": "2026-12-27T06:17:23.004Z",
       "level": "CLAIM",
       "msg": "¡Solución enviada con éxito a zhangjiayang6835-cyber/bounty-plaza #4588! Recompensa en juego: $20000"
@@ -2375,31 +2410,6 @@
       "time": "2026-12-21T00:21:30.646Z",
       "level": "INFO",
       "msg": "Escaneo completado: 40 bounties activos con un pozo total de $150,543 USD."
-    },
-    {
-      "time": "2026-12-21T00:21:28.072Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-12-21T00:21:28.071Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-12-20T21:03:55.822Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $150,443 USD."
-    },
-    {
-      "time": "2026-12-20T21:03:53.284Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-12-20T21:03:53.283Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
     }
   ]
 }
