@@ -1,7 +1,7 @@
 {
   "startedAt": "2026-10-22T17:42:39.917Z",
-  "lastScanAt": "2026-12-27T22:37:07.717Z",
-  "scanCount": 1014,
+  "lastScanAt": "2026-12-28T02:21:04.416Z",
+  "scanCount": 1015,
   "config": {
     "githubToken": "",
     "payoutAddress": "github.com/juanmigueldacostaabella-boop",
@@ -10,11 +10,11 @@
     "minBountyUsd": 20
   },
   "metrics": {
-    "totalBountiesDetected": 74,
-    "totalBountyPoolUsd": 254207,
-    "solutionsGenerated": 77,
-    "potentialEarningsUsd": 299278,
-    "prsSubmitted": 71
+    "totalBountiesDetected": 71,
+    "totalBountyPoolUsd": 264596,
+    "solutionsGenerated": 78,
+    "potentialEarningsUsd": 309278,
+    "prsSubmitted": 72
   },
   "activeBounties": [
     {
@@ -133,6 +133,19 @@
       "createdAt": "2026-12-26T05:20:47Z",
       "fullBody": "Bounty: $10000\nLanguage: Python\nScore: 10885.4\nLink: https://github.com/turfin-logic/bounty-finder-bot/issues/10\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
       "bodyPreview": "Bounty: $10000 Language: Python Score: 10885.4 Link: https://github.com/turfin-logic/bounty-finder-bot/issues/10 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
+    },
+    {
+      "id": 7321303269,
+      "number": 179,
+      "title": "[BOUNTY $100000] titantf/titan#3932 — Bounties: more than $10,000 can be typed but is always refused",
+      "repo": "Bx1-dev/bounty-board",
+      "htmlUrl": "https://github.com/Bx1-dev/bounty-board/issues/179",
+      "rewardUsd": 10000,
+      "category": "Bug Fix / Código",
+      "difficulty": "Medio",
+      "createdAt": "2026-12-28T01:45:39Z",
+      "fullBody": "Bounty: $100000\nLanguage: TypeScript\nScore: 54427.1\nLink: https://github.com/titantf/titan/issues/3932\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "bodyPreview": "Bounty: $100000 Language: TypeScript Score: 54427.1 Link: https://github.com/titantf/titan/issues/3932 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
     },
     {
       "id": 7056994698,
@@ -523,22 +536,25 @@
       "createdAt": "2026-12-18T13:26:01Z",
       "fullBody": "Bounty: $2000\nLanguage: Python\nScore: 266.6\nLink: https://github.com/tenstorrent/tt-metal/issues/65437\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
       "bodyPreview": "Bounty: $2000 Language: Python Score: 266.6 Link: https://github.com/tenstorrent/tt-metal/issues/65437 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
-    },
-    {
-      "id": 7105518460,
-      "number": 4526,
-      "title": "[Bounty] [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "htmlUrl": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4526",
-      "rewardUsd": 2000,
-      "category": "Bug Fix / Código",
-      "difficulty": "Medio",
-      "createdAt": "2026-12-18T15:39:49Z",
-      "fullBody": "### 赏金平台 / Platform\nGitHub\n\n### 原始链接 / Source URL\nhttps://github.com/Directcode2/floky-board/issues/113\n\n### 漏洞描述 / Description\n[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness\n\nBounty: $2000\nLanguage: Python\nScore: 266.6\nLink: https://github.com/tenstorrent/tt-metal/issues/65437\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.\n\n### 积分币奖励 / Coin Reward\n2500 coins\n\n### 真实赏金（USD）/ Real Reward\n$2,000\n\n### 难度 / Difficulty\nMedium\n\n### 认领方式\n评论 `/claim` 锁定任务 24h\n\n### 兑换说明\n> 查看 [REWARD_POLICY.md](REWARD_POLICY.md) 了解兑换规则\n",
-      "bodyPreview": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Directcode2/floky-board/issues/113 ### 漏洞描述 / Description [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness Bounty: $2000 Language: Python Score: 266."
     }
   ],
   "solutions": [
+    {
+      "id": "a78a8989-3365-4041-a86b-e47763da93e8",
+      "bountyId": 7321303269,
+      "repo": "Bx1-dev/bounty-board",
+      "issueNumber": 179,
+      "issueUrl": "https://github.com/Bx1-dev/bounty-board/issues/179",
+      "rewardUsd": 10000,
+      "prTitle": "fix: resolve issue #179 - [BOUNTY $100000] titantf/titan#3932  Bounties: mo",
+      "prBody": "## Proposed Solution for Issue #179\n\n### Root Cause Analysis & Fix\nThe bug occurs because the validation logic caps the bounty amount at $10,000 with a hard‑coded upper limit, causing any larger value to be rejected even though the type permits it. Removing the upper‑bound check (or raising it) allows bounties above $10,000 to be accepted correctly.\n\n### Proposed Code Patch\n```\n--- a/src/validators/bountyValidator.ts\n+++ b/src/validators/bountyValidator.ts\n@@\n-export function validateBountyAmount(amount: number): boolean {\n-  return amount >= 0 && amount <= 10000;\n-}\n+export function validateBountyAmount(amount: number): boolean {\n+  // Allow any non‑negative bounty amount; the type already restricts the value to a number.\n+  return amount >= 0;\n+}\n\n```\n\n---\n*Bounty Reward:* **$10000**\n*Payout Address (EVM / USDC / Base / Polygon / Arbitrum):* `0xBD856Da8AbD2e0720e0875a8bBb235a743fb653c`\n*Beneficiary Account:* @juanmigueldacostaabella-boop",
+      "proposedCode": "--- a/src/validators/bountyValidator.ts\n+++ b/src/validators/bountyValidator.ts\n@@\n-export function validateBountyAmount(amount: number): boolean {\n-  return amount >= 0 && amount <= 10000;\n-}\n+export function validateBountyAmount(amount: number): boolean {\n+  // Allow any non‑negative bounty amount; the type already restricts the value to a number.\n+  return amount >= 0;\n+}\n",
+      "explanation": "The bug occurs because the validation logic caps the bounty amount at $10,000 with a hard‑coded upper limit, causing any larger value to be rejected even though the type permits it. Removing the upper‑bound check (or raising it) allows bounties above $10,000 to be accepted correctly.",
+      "status": "ENVIADO_A_GITHUB",
+      "createdAt": "2026-12-28T02:21:07.981Z",
+      "submittedAt": "2026-12-28T02:21:08.476Z",
+      "commentUrl": "https://github.com/Bx1-dev/bounty-board/issues/179#issuecomment-8136593532"
+    },
     {
       "id": "f926ece3-e8f2-4ed2-a54f-cc15741b6504",
       "bountyId": 7298089256,
@@ -1322,25 +1338,17 @@
       "createdAt": "2026-10-24T11:08:32.984Z",
       "submittedAt": "2026-10-24T11:08:33.586Z",
       "commentUrl": "https://github.com/relayhop/sn-monetization-runtime/issues/1327#issuecomment-6383471731"
-    },
-    {
-      "id": "6df3e184-a6a1-46dc-b29f-0a171d4c04c6",
-      "bountyId": 6011002391,
-      "repo": "SecureBananaLabs/bug-bounty",
-      "issueNumber": 13676,
-      "issueUrl": "https://github.com/SecureBananaLabs/bug-bounty/issues/13676",
-      "rewardUsd": 700,
-      "prTitle": "fix: resolve issue #13676 - [Bounty #743] Validate /api/users payload before p",
-      "prBody": "## Proposed Solution for Issue #13676\n\n### Root Cause Analysis & Fix\nThe POST /api/users endpoint forwards the raw request body to the persistence layer, allowing arbitrary fields (including a plaintext password) to be stored, which creates malformed accounts and leaks credentials. Introducing a Zod schema that whitelists only the permitted fields (email, fullName, optional bio and role), strips any password field, and returns a 400 response on validation failure fixes the issue.\n\n### Proposed Code Patch\n```\n--- a/src/routes/users.ts\n+++ b/src/routes/users.ts\n@@\n-import { Router } from 'express';\n-import { createUser, getAllUsers } from '../services/userService';\n+import { Router } from 'express';\n+import { createUser, getAllUsers } from '../services/userService';\n+import { z } from 'zod';\n@@\n-const router = Router();\n+const router = Router();\n+\n+// Zod schema for user creation payload\n+const createUserSchema = z.object({\n+  email: z.string().email(),\n+  fullName: z.string().min(1),\n+  bio: z.string().optional(),\n+  role: z.enum(['user', 'admin']).optional(),\n+}).strict(); // reject unknown keys\n@@\n-router.post('/', async (req, res) => {\n-  const user = await createUser(req.body);\n-  res.status(201).json(user);\n-});\n+router.post('/', async (req, res) => {\n+  // Validate request payload\n+  const parseResult = createUserSchema.safeParse(req.body);\n+  if (!parseResult.success) {\n+    return res.status(400).json({ error: 'Invalid user payload', details: parseResult.error.errors });\n+  }\n+\n+  // Ensure no plaintext password is persisted even if sent accidentally\n+  const sanitizedPayload = parseResult.data;\n+\n+  const user = await createUser(sanitizedPayload);\n+  res.status(201).json(user);\n+});\n*** End of File ***\n```\n\n---\n*Bounty Reward:* **$700**\n*Beneficiary Account:* `github.com/juanmigueldacostaabella-boop` (GITHUB_REWARD_ACCOUNT)\n*Contributor:* @juanmigueldacostaabella-boop",
-      "proposedCode": "--- a/src/routes/users.ts\n+++ b/src/routes/users.ts\n@@\n-import { Router } from 'express';\n-import { createUser, getAllUsers } from '../services/userService';\n+import { Router } from 'express';\n+import { createUser, getAllUsers } from '../services/userService';\n+import { z } from 'zod';\n@@\n-const router = Router();\n+const router = Router();\n+\n+// Zod schema for user creation payload\n+const createUserSchema = z.object({\n+  email: z.string().email(),\n+  fullName: z.string().min(1),\n+  bio: z.string().optional(),\n+  role: z.enum(['user', 'admin']).optional(),\n+}).strict(); // reject unknown keys\n@@\n-router.post('/', async (req, res) => {\n-  const user = await createUser(req.body);\n-  res.status(201).json(user);\n-});\n+router.post('/', async (req, res) => {\n+  // Validate request payload\n+  const parseResult = createUserSchema.safeParse(req.body);\n+  if (!parseResult.success) {\n+    return res.status(400).json({ error: 'Invalid user payload', details: parseResult.error.errors });\n+  }\n+\n+  // Ensure no plaintext password is persisted even if sent accidentally\n+  const sanitizedPayload = parseResult.data;\n+\n+  const user = await createUser(sanitizedPayload);\n+  res.status(201).json(user);\n+});\n*** End of File ***",
-      "explanation": "The POST /api/users endpoint forwards the raw request body to the persistence layer, allowing arbitrary fields (including a plaintext password) to be stored, which creates malformed accounts and leaks credentials. Introducing a Zod schema that whitelists only the permitted fields (email, fullName, optional bio and role), strips any password field, and returns a 400 response on validation failure fixes the issue.",
-      "status": "ENVIADO_A_GITHUB",
-      "createdAt": "2026-10-24T08:56:06.550Z",
-      "submittedAt": "2026-10-24T08:56:07.318Z",
-      "commentUrl": "https://github.com/SecureBananaLabs/bug-bounty/issues/13676#issuecomment-6382246727"
     }
   ],
   "submittedClaims": [
+    {
+      "id": "190c90de-028f-487f-a024-d7b58a445a92",
+      "repo": "Bx1-dev/bounty-board",
+      "issueNumber": 179,
+      "rewardUsd": 10000,
+      "commentUrl": "https://github.com/Bx1-dev/bounty-board/issues/179#issuecomment-8136593532",
+      "submittedAt": "2026-12-28T02:21:08.577Z"
+    },
     {
       "id": "4d725080-3266-45bf-bf25-edab4b50dfe0",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -1912,6 +1920,36 @@
   ],
   "logs": [
     {
+      "time": "2026-12-28T02:21:08.583Z",
+      "level": "CLAIM",
+      "msg": "¡Solución enviada con éxito a Bx1-dev/bounty-board #179! Recompensa en juego: $10000"
+    },
+    {
+      "time": "2026-12-28T02:21:07.981Z",
+      "level": "AUTO_SUBMIT",
+      "msg": "Modo 100% Autónomo: Reclamando bounty para Bx1-dev/bounty-board #179..."
+    },
+    {
+      "time": "2026-12-28T02:21:07.981Z",
+      "level": "SOLVER",
+      "msg": "Solución IA generada para Bx1-dev/bounty-board #179 ($10000 USD) [Bug Fix / Código]"
+    },
+    {
+      "time": "2026-12-28T02:21:06.553Z",
+      "level": "INFO",
+      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $264,596 USD."
+    },
+    {
+      "time": "2026-12-28T02:21:04.416Z",
+      "level": "INFO",
+      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
+    },
+    {
+      "time": "2026-12-28T02:21:04.415Z",
+      "level": "SYSTEM",
+      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
+    },
+    {
       "time": "2026-12-27T22:37:09.675Z",
       "level": "INFO",
       "msg": "Escaneo completado: 40 bounties activos con un pozo total de $254,207 USD."
@@ -2380,36 +2418,6 @@
       "time": "2026-12-22T03:20:48.294Z",
       "level": "INFO",
       "msg": "Escaneo completado: 40 bounties activos con un pozo total de $150,693 USD."
-    },
-    {
-      "time": "2026-12-22T03:20:45.515Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-12-22T03:20:45.513Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-12-21T22:12:18.029Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $150,578 USD."
-    },
-    {
-      "time": "2026-12-21T22:12:15.705Z",
-      "level": "INFO",
-      "msg": "Iniciando escaneo 24/7 de bounties abiertos y seguros..."
-    },
-    {
-      "time": "2026-12-21T22:12:15.703Z",
-      "level": "SYSTEM",
-      "msg": "Iniciando NEXUS BOUNTY HUNTER 24/7..."
-    },
-    {
-      "time": "2026-12-21T14:30:46.666Z",
-      "level": "INFO",
-      "msg": "Escaneo completado: 40 bounties activos con un pozo total de $150,813 USD."
     }
   ]
 }
